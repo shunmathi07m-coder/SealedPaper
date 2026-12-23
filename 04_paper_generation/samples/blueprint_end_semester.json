@@ -1,0 +1,50 @@
+{
+  "exam_id": 1,
+  "question_bank_id": 1,
+  "subject": "Computer Networks",
+  "name": "Computer Networks - End Semester",
+  "duration_minutes": 180,
+  "total_marks": "100",
+  "total_questions": 50,
+  "sections": [
+    {
+      "name": "Part A",
+      "question_count": 30,
+      "marks_per_question": "1",
+      "question_types": [
+        "mcq",
+        "true_false"
+      ],
+      "negative_marks": "0.25"
+    },
+    {
+      "name": "Part B",
+      "question_count": 15,
+      "marks_per_question": "3",
+      "question_types": [
+        "short_answer",
+        "multiple_select"
+      ],
+      "negative_marks": "0"
+    },
+    {
+      "name": "Part C",
+      "question_count": 5,
+      "marks_per_question": "5",
+      "question_types": [
+        "descriptive"
+      ],
+      "negative_marks": "0"
+    }
+  ],
+  "difficulty_distribution": {
+    "easy": 40,
+    "medium": 40,
+    "hard": 20
+  },
+  "topic_distribution": {
+    "ports": 40,
+    "subnetting": 40,
+    "protocols": 20
+  }
+}

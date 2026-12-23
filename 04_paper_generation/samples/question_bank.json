@@ -1,0 +1,3056 @@
+{
+ "bank": {
+  "name": "Computer Networks",
+  "subject": "Computer Networks",
+  "exam_category": "Semester",
+  "academic_level": "Undergraduate"
+ },
+ "questions": [
+  {
+   "question_type": "mcq",
+   "question_text": "What is the default port for FTP control?",
+   "topic": "Ports",
+   "difficulty": "easy",
+   "correct_answer": [
+    "A"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "21"
+    },
+    {
+     "key": "B",
+     "text": "22"
+    },
+    {
+     "key": "C",
+     "text": "23"
+    },
+    {
+     "key": "D",
+     "text": "25"
+    }
+   ]
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "The default port for FTP control is 22.",
+   "topic": "Ports",
+   "difficulty": "easy",
+   "correct_answer": false,
+   "tags": [
+    "ports"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "State the default port number used by FTP control.",
+   "topic": "Ports",
+   "difficulty": "easy",
+   "correct_answer": [
+    "21"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "What is the default port for SSH?",
+   "topic": "Ports",
+   "difficulty": "medium",
+   "correct_answer": [
+    "B"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "23"
+    },
+    {
+     "key": "B",
+     "text": "22"
+    },
+    {
+     "key": "C",
+     "text": "25"
+    },
+    {
+     "key": "D",
+     "text": "53"
+    }
+   ]
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "The default port for SSH is 22.",
+   "topic": "Ports",
+   "difficulty": "medium",
+   "correct_answer": true,
+   "tags": [
+    "ports"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "State the default port number used by SSH.",
+   "topic": "Ports",
+   "difficulty": "medium",
+   "correct_answer": [
+    "22"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "What is the default port for Telnet?",
+   "topic": "Ports",
+   "difficulty": "hard",
+   "correct_answer": [
+    "C"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "25"
+    },
+    {
+     "key": "B",
+     "text": "53"
+    },
+    {
+     "key": "C",
+     "text": "23"
+    },
+    {
+     "key": "D",
+     "text": "69"
+    }
+   ]
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "The default port for Telnet is 25.",
+   "topic": "Ports",
+   "difficulty": "hard",
+   "correct_answer": false,
+   "tags": [
+    "ports"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "State the default port number used by Telnet.",
+   "topic": "Ports",
+   "difficulty": "hard",
+   "correct_answer": [
+    "23"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "What is the default port for SMTP?",
+   "topic": "Ports",
+   "difficulty": "easy",
+   "correct_answer": [
+    "D"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "53"
+    },
+    {
+     "key": "B",
+     "text": "69"
+    },
+    {
+     "key": "C",
+     "text": "80"
+    },
+    {
+     "key": "D",
+     "text": "25"
+    }
+   ]
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "The default port for SMTP is 25.",
+   "topic": "Ports",
+   "difficulty": "easy",
+   "correct_answer": true,
+   "tags": [
+    "ports"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "State the default port number used by SMTP.",
+   "topic": "Ports",
+   "difficulty": "easy",
+   "correct_answer": [
+    "25"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "What is the default port for DNS?",
+   "topic": "Ports",
+   "difficulty": "medium",
+   "correct_answer": [
+    "A"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "53"
+    },
+    {
+     "key": "B",
+     "text": "69"
+    },
+    {
+     "key": "C",
+     "text": "80"
+    },
+    {
+     "key": "D",
+     "text": "110"
+    }
+   ]
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "The default port for DNS is 69.",
+   "topic": "Ports",
+   "difficulty": "medium",
+   "correct_answer": false,
+   "tags": [
+    "ports"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "State the default port number used by DNS.",
+   "topic": "Ports",
+   "difficulty": "medium",
+   "correct_answer": [
+    "53"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "What is the default port for TFTP?",
+   "topic": "Ports",
+   "difficulty": "hard",
+   "correct_answer": [
+    "B"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "80"
+    },
+    {
+     "key": "B",
+     "text": "69"
+    },
+    {
+     "key": "C",
+     "text": "110"
+    },
+    {
+     "key": "D",
+     "text": "123"
+    }
+   ]
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "The default port for TFTP is 69.",
+   "topic": "Ports",
+   "difficulty": "hard",
+   "correct_answer": true,
+   "tags": [
+    "ports"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "State the default port number used by TFTP.",
+   "topic": "Ports",
+   "difficulty": "hard",
+   "correct_answer": [
+    "69"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "What is the default port for HTTP?",
+   "topic": "Ports",
+   "difficulty": "easy",
+   "correct_answer": [
+    "C"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "110"
+    },
+    {
+     "key": "B",
+     "text": "123"
+    },
+    {
+     "key": "C",
+     "text": "80"
+    },
+    {
+     "key": "D",
+     "text": "143"
+    }
+   ]
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "The default port for HTTP is 110.",
+   "topic": "Ports",
+   "difficulty": "easy",
+   "correct_answer": false,
+   "tags": [
+    "ports"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "State the default port number used by HTTP.",
+   "topic": "Ports",
+   "difficulty": "easy",
+   "correct_answer": [
+    "80"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "What is the default port for POP3?",
+   "topic": "Ports",
+   "difficulty": "medium",
+   "correct_answer": [
+    "D"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "123"
+    },
+    {
+     "key": "B",
+     "text": "143"
+    },
+    {
+     "key": "C",
+     "text": "161"
+    },
+    {
+     "key": "D",
+     "text": "110"
+    }
+   ]
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "The default port for POP3 is 110.",
+   "topic": "Ports",
+   "difficulty": "medium",
+   "correct_answer": true,
+   "tags": [
+    "ports"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "State the default port number used by POP3.",
+   "topic": "Ports",
+   "difficulty": "medium",
+   "correct_answer": [
+    "110"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "What is the default port for NTP?",
+   "topic": "Ports",
+   "difficulty": "hard",
+   "correct_answer": [
+    "A"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "123"
+    },
+    {
+     "key": "B",
+     "text": "143"
+    },
+    {
+     "key": "C",
+     "text": "161"
+    },
+    {
+     "key": "D",
+     "text": "179"
+    }
+   ]
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "The default port for NTP is 143.",
+   "topic": "Ports",
+   "difficulty": "hard",
+   "correct_answer": false,
+   "tags": [
+    "ports"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "State the default port number used by NTP.",
+   "topic": "Ports",
+   "difficulty": "hard",
+   "correct_answer": [
+    "123"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "What is the default port for IMAP?",
+   "topic": "Ports",
+   "difficulty": "easy",
+   "correct_answer": [
+    "B"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "161"
+    },
+    {
+     "key": "B",
+     "text": "143"
+    },
+    {
+     "key": "C",
+     "text": "179"
+    },
+    {
+     "key": "D",
+     "text": "389"
+    }
+   ]
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "The default port for IMAP is 143.",
+   "topic": "Ports",
+   "difficulty": "easy",
+   "correct_answer": true,
+   "tags": [
+    "ports"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "State the default port number used by IMAP.",
+   "topic": "Ports",
+   "difficulty": "easy",
+   "correct_answer": [
+    "143"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "What is the default port for SNMP?",
+   "topic": "Ports",
+   "difficulty": "medium",
+   "correct_answer": [
+    "C"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "179"
+    },
+    {
+     "key": "B",
+     "text": "389"
+    },
+    {
+     "key": "C",
+     "text": "161"
+    },
+    {
+     "key": "D",
+     "text": "443"
+    }
+   ]
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "The default port for SNMP is 179.",
+   "topic": "Ports",
+   "difficulty": "medium",
+   "correct_answer": false,
+   "tags": [
+    "ports"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "State the default port number used by SNMP.",
+   "topic": "Ports",
+   "difficulty": "medium",
+   "correct_answer": [
+    "161"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "What is the default port for BGP?",
+   "topic": "Ports",
+   "difficulty": "hard",
+   "correct_answer": [
+    "D"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "389"
+    },
+    {
+     "key": "B",
+     "text": "443"
+    },
+    {
+     "key": "C",
+     "text": "465"
+    },
+    {
+     "key": "D",
+     "text": "179"
+    }
+   ]
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "The default port for BGP is 179.",
+   "topic": "Ports",
+   "difficulty": "hard",
+   "correct_answer": true,
+   "tags": [
+    "ports"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "State the default port number used by BGP.",
+   "topic": "Ports",
+   "difficulty": "hard",
+   "correct_answer": [
+    "179"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "What is the default port for LDAP?",
+   "topic": "Ports",
+   "difficulty": "easy",
+   "correct_answer": [
+    "A"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "389"
+    },
+    {
+     "key": "B",
+     "text": "443"
+    },
+    {
+     "key": "C",
+     "text": "465"
+    },
+    {
+     "key": "D",
+     "text": "514"
+    }
+   ]
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "The default port for LDAP is 443.",
+   "topic": "Ports",
+   "difficulty": "easy",
+   "correct_answer": false,
+   "tags": [
+    "ports"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "State the default port number used by LDAP.",
+   "topic": "Ports",
+   "difficulty": "easy",
+   "correct_answer": [
+    "389"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "What is the default port for HTTPS?",
+   "topic": "Ports",
+   "difficulty": "medium",
+   "correct_answer": [
+    "B"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "465"
+    },
+    {
+     "key": "B",
+     "text": "443"
+    },
+    {
+     "key": "C",
+     "text": "514"
+    },
+    {
+     "key": "D",
+     "text": "636"
+    }
+   ]
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "The default port for HTTPS is 443.",
+   "topic": "Ports",
+   "difficulty": "medium",
+   "correct_answer": true,
+   "tags": [
+    "ports"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "State the default port number used by HTTPS.",
+   "topic": "Ports",
+   "difficulty": "medium",
+   "correct_answer": [
+    "443"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "What is the default port for SMTPS?",
+   "topic": "Ports",
+   "difficulty": "hard",
+   "correct_answer": [
+    "C"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "514"
+    },
+    {
+     "key": "B",
+     "text": "636"
+    },
+    {
+     "key": "C",
+     "text": "465"
+    },
+    {
+     "key": "D",
+     "text": "993"
+    }
+   ]
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "The default port for SMTPS is 514.",
+   "topic": "Ports",
+   "difficulty": "hard",
+   "correct_answer": false,
+   "tags": [
+    "ports"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "State the default port number used by SMTPS.",
+   "topic": "Ports",
+   "difficulty": "hard",
+   "correct_answer": [
+    "465"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "What is the default port for Syslog?",
+   "topic": "Ports",
+   "difficulty": "easy",
+   "correct_answer": [
+    "D"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "636"
+    },
+    {
+     "key": "B",
+     "text": "993"
+    },
+    {
+     "key": "C",
+     "text": "995"
+    },
+    {
+     "key": "D",
+     "text": "514"
+    }
+   ]
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "The default port for Syslog is 514.",
+   "topic": "Ports",
+   "difficulty": "easy",
+   "correct_answer": true,
+   "tags": [
+    "ports"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "State the default port number used by Syslog.",
+   "topic": "Ports",
+   "difficulty": "easy",
+   "correct_answer": [
+    "514"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "What is the default port for LDAPS?",
+   "topic": "Ports",
+   "difficulty": "medium",
+   "correct_answer": [
+    "A"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "636"
+    },
+    {
+     "key": "B",
+     "text": "993"
+    },
+    {
+     "key": "C",
+     "text": "995"
+    },
+    {
+     "key": "D",
+     "text": "3389"
+    }
+   ]
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "The default port for LDAPS is 993.",
+   "topic": "Ports",
+   "difficulty": "medium",
+   "correct_answer": false,
+   "tags": [
+    "ports"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "State the default port number used by LDAPS.",
+   "topic": "Ports",
+   "difficulty": "medium",
+   "correct_answer": [
+    "636"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "What is the default port for IMAPS?",
+   "topic": "Ports",
+   "difficulty": "hard",
+   "correct_answer": [
+    "B"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "995"
+    },
+    {
+     "key": "B",
+     "text": "993"
+    },
+    {
+     "key": "C",
+     "text": "3389"
+    },
+    {
+     "key": "D",
+     "text": "3306"
+    }
+   ]
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "The default port for IMAPS is 993.",
+   "topic": "Ports",
+   "difficulty": "hard",
+   "correct_answer": true,
+   "tags": [
+    "ports"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "State the default port number used by IMAPS.",
+   "topic": "Ports",
+   "difficulty": "hard",
+   "correct_answer": [
+    "993"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "What is the default port for POP3S?",
+   "topic": "Ports",
+   "difficulty": "easy",
+   "correct_answer": [
+    "C"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "3389"
+    },
+    {
+     "key": "B",
+     "text": "3306"
+    },
+    {
+     "key": "C",
+     "text": "995"
+    },
+    {
+     "key": "D",
+     "text": "5432"
+    }
+   ]
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "The default port for POP3S is 3389.",
+   "topic": "Ports",
+   "difficulty": "easy",
+   "correct_answer": false,
+   "tags": [
+    "ports"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "State the default port number used by POP3S.",
+   "topic": "Ports",
+   "difficulty": "easy",
+   "correct_answer": [
+    "995"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "What is the default port for RDP?",
+   "topic": "Ports",
+   "difficulty": "medium",
+   "correct_answer": [
+    "D"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "3306"
+    },
+    {
+     "key": "B",
+     "text": "5432"
+    },
+    {
+     "key": "C",
+     "text": "5060"
+    },
+    {
+     "key": "D",
+     "text": "3389"
+    }
+   ]
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "The default port for RDP is 3389.",
+   "topic": "Ports",
+   "difficulty": "medium",
+   "correct_answer": true,
+   "tags": [
+    "ports"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "State the default port number used by RDP.",
+   "topic": "Ports",
+   "difficulty": "medium",
+   "correct_answer": [
+    "3389"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "What is the default port for MySQL?",
+   "topic": "Ports",
+   "difficulty": "hard",
+   "correct_answer": [
+    "A"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "3306"
+    },
+    {
+     "key": "B",
+     "text": "5432"
+    },
+    {
+     "key": "C",
+     "text": "5060"
+    },
+    {
+     "key": "D",
+     "text": "6379"
+    }
+   ]
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "The default port for MySQL is 5432.",
+   "topic": "Ports",
+   "difficulty": "hard",
+   "correct_answer": false,
+   "tags": [
+    "ports"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "State the default port number used by MySQL.",
+   "topic": "Ports",
+   "difficulty": "hard",
+   "correct_answer": [
+    "3306"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "What is the default port for PostgreSQL?",
+   "topic": "Ports",
+   "difficulty": "easy",
+   "correct_answer": [
+    "B"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "5060"
+    },
+    {
+     "key": "B",
+     "text": "5432"
+    },
+    {
+     "key": "C",
+     "text": "6379"
+    },
+    {
+     "key": "D",
+     "text": "21"
+    }
+   ]
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "The default port for PostgreSQL is 5432.",
+   "topic": "Ports",
+   "difficulty": "easy",
+   "correct_answer": true,
+   "tags": [
+    "ports"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "State the default port number used by PostgreSQL.",
+   "topic": "Ports",
+   "difficulty": "easy",
+   "correct_answer": [
+    "5432"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "What is the default port for SIP?",
+   "topic": "Ports",
+   "difficulty": "medium",
+   "correct_answer": [
+    "C"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "6379"
+    },
+    {
+     "key": "B",
+     "text": "21"
+    },
+    {
+     "key": "C",
+     "text": "5060"
+    },
+    {
+     "key": "D",
+     "text": "22"
+    }
+   ]
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "The default port for SIP is 6379.",
+   "topic": "Ports",
+   "difficulty": "medium",
+   "correct_answer": false,
+   "tags": [
+    "ports"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "State the default port number used by SIP.",
+   "topic": "Ports",
+   "difficulty": "medium",
+   "correct_answer": [
+    "5060"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "What is the default port for Redis?",
+   "topic": "Ports",
+   "difficulty": "hard",
+   "correct_answer": [
+    "D"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "21"
+    },
+    {
+     "key": "B",
+     "text": "22"
+    },
+    {
+     "key": "C",
+     "text": "23"
+    },
+    {
+     "key": "D",
+     "text": "6379"
+    }
+   ]
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "The default port for Redis is 6379.",
+   "topic": "Ports",
+   "difficulty": "hard",
+   "correct_answer": true,
+   "tags": [
+    "ports"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "State the default port number used by Redis.",
+   "topic": "Ports",
+   "difficulty": "hard",
+   "correct_answer": [
+    "6379"
+   ],
+   "tags": [
+    "ports"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "How many usable IPv4 host addresses does a /8 network have?",
+   "topic": "Subnetting",
+   "difficulty": "easy",
+   "correct_answer": [
+    "A"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "16777214"
+    },
+    {
+     "key": "B",
+     "text": "16777216"
+    },
+    {
+     "key": "C",
+     "text": "16777215"
+    },
+    {
+     "key": "D",
+     "text": "8388606"
+    }
+   ]
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "Write the dotted-decimal subnet mask for /8.",
+   "topic": "Subnetting",
+   "difficulty": "easy",
+   "correct_answer": [
+    "255.0.0.0"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "A /8 IPv4 prefix leaves 24 host bits.",
+   "topic": "Subnetting",
+   "difficulty": "easy",
+   "correct_answer": true,
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "How many usable IPv4 host addresses does a /9 network have?",
+   "topic": "Subnetting",
+   "difficulty": "medium",
+   "correct_answer": [
+    "B"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "8388608"
+    },
+    {
+     "key": "B",
+     "text": "8388606"
+    },
+    {
+     "key": "C",
+     "text": "8388607"
+    },
+    {
+     "key": "D",
+     "text": "4194302"
+    }
+   ]
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "Write the dotted-decimal subnet mask for /9.",
+   "topic": "Subnetting",
+   "difficulty": "medium",
+   "correct_answer": [
+    "255.128.0.0"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "A /9 IPv4 prefix leaves 24 host bits.",
+   "topic": "Subnetting",
+   "difficulty": "medium",
+   "correct_answer": false,
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "How many usable IPv4 host addresses does a /10 network have?",
+   "topic": "Subnetting",
+   "difficulty": "hard",
+   "correct_answer": [
+    "C"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "4194304"
+    },
+    {
+     "key": "B",
+     "text": "4194303"
+    },
+    {
+     "key": "C",
+     "text": "4194302"
+    },
+    {
+     "key": "D",
+     "text": "2097150"
+    }
+   ]
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "Write the dotted-decimal subnet mask for /10.",
+   "topic": "Subnetting",
+   "difficulty": "hard",
+   "correct_answer": [
+    "255.192.0.0"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "A /10 IPv4 prefix leaves 22 host bits.",
+   "topic": "Subnetting",
+   "difficulty": "hard",
+   "correct_answer": true,
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "How many usable IPv4 host addresses does a /11 network have?",
+   "topic": "Subnetting",
+   "difficulty": "easy",
+   "correct_answer": [
+    "D"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "2097152"
+    },
+    {
+     "key": "B",
+     "text": "2097151"
+    },
+    {
+     "key": "C",
+     "text": "1048574"
+    },
+    {
+     "key": "D",
+     "text": "2097150"
+    }
+   ]
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "Write the dotted-decimal subnet mask for /11.",
+   "topic": "Subnetting",
+   "difficulty": "easy",
+   "correct_answer": [
+    "255.224.0.0"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "A /11 IPv4 prefix leaves 22 host bits.",
+   "topic": "Subnetting",
+   "difficulty": "easy",
+   "correct_answer": false,
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "How many usable IPv4 host addresses does a /12 network have?",
+   "topic": "Subnetting",
+   "difficulty": "medium",
+   "correct_answer": [
+    "A"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "1048574"
+    },
+    {
+     "key": "B",
+     "text": "1048576"
+    },
+    {
+     "key": "C",
+     "text": "1048575"
+    },
+    {
+     "key": "D",
+     "text": "524286"
+    }
+   ]
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "Write the dotted-decimal subnet mask for /12.",
+   "topic": "Subnetting",
+   "difficulty": "medium",
+   "correct_answer": [
+    "255.240.0.0"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "A /12 IPv4 prefix leaves 20 host bits.",
+   "topic": "Subnetting",
+   "difficulty": "medium",
+   "correct_answer": true,
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "How many usable IPv4 host addresses does a /13 network have?",
+   "topic": "Subnetting",
+   "difficulty": "hard",
+   "correct_answer": [
+    "B"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "524288"
+    },
+    {
+     "key": "B",
+     "text": "524286"
+    },
+    {
+     "key": "C",
+     "text": "524287"
+    },
+    {
+     "key": "D",
+     "text": "262142"
+    }
+   ]
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "Write the dotted-decimal subnet mask for /13.",
+   "topic": "Subnetting",
+   "difficulty": "hard",
+   "correct_answer": [
+    "255.248.0.0"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "A /13 IPv4 prefix leaves 20 host bits.",
+   "topic": "Subnetting",
+   "difficulty": "hard",
+   "correct_answer": false,
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "How many usable IPv4 host addresses does a /14 network have?",
+   "topic": "Subnetting",
+   "difficulty": "easy",
+   "correct_answer": [
+    "C"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "262144"
+    },
+    {
+     "key": "B",
+     "text": "262143"
+    },
+    {
+     "key": "C",
+     "text": "262142"
+    },
+    {
+     "key": "D",
+     "text": "131070"
+    }
+   ]
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "Write the dotted-decimal subnet mask for /14.",
+   "topic": "Subnetting",
+   "difficulty": "easy",
+   "correct_answer": [
+    "255.252.0.0"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "A /14 IPv4 prefix leaves 18 host bits.",
+   "topic": "Subnetting",
+   "difficulty": "easy",
+   "correct_answer": true,
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "How many usable IPv4 host addresses does a /15 network have?",
+   "topic": "Subnetting",
+   "difficulty": "medium",
+   "correct_answer": [
+    "D"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "131072"
+    },
+    {
+     "key": "B",
+     "text": "131071"
+    },
+    {
+     "key": "C",
+     "text": "65534"
+    },
+    {
+     "key": "D",
+     "text": "131070"
+    }
+   ]
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "Write the dotted-decimal subnet mask for /15.",
+   "topic": "Subnetting",
+   "difficulty": "medium",
+   "correct_answer": [
+    "255.254.0.0"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "A /15 IPv4 prefix leaves 18 host bits.",
+   "topic": "Subnetting",
+   "difficulty": "medium",
+   "correct_answer": false,
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "How many usable IPv4 host addresses does a /16 network have?",
+   "topic": "Subnetting",
+   "difficulty": "hard",
+   "correct_answer": [
+    "A"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "65534"
+    },
+    {
+     "key": "B",
+     "text": "65536"
+    },
+    {
+     "key": "C",
+     "text": "65535"
+    },
+    {
+     "key": "D",
+     "text": "32766"
+    }
+   ]
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "Write the dotted-decimal subnet mask for /16.",
+   "topic": "Subnetting",
+   "difficulty": "hard",
+   "correct_answer": [
+    "255.255.0.0"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "A /16 IPv4 prefix leaves 16 host bits.",
+   "topic": "Subnetting",
+   "difficulty": "hard",
+   "correct_answer": true,
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "How many usable IPv4 host addresses does a /17 network have?",
+   "topic": "Subnetting",
+   "difficulty": "easy",
+   "correct_answer": [
+    "B"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "32768"
+    },
+    {
+     "key": "B",
+     "text": "32766"
+    },
+    {
+     "key": "C",
+     "text": "32767"
+    },
+    {
+     "key": "D",
+     "text": "16382"
+    }
+   ]
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "Write the dotted-decimal subnet mask for /17.",
+   "topic": "Subnetting",
+   "difficulty": "easy",
+   "correct_answer": [
+    "255.255.128.0"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "A /17 IPv4 prefix leaves 16 host bits.",
+   "topic": "Subnetting",
+   "difficulty": "easy",
+   "correct_answer": false,
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "How many usable IPv4 host addresses does a /18 network have?",
+   "topic": "Subnetting",
+   "difficulty": "medium",
+   "correct_answer": [
+    "C"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "16384"
+    },
+    {
+     "key": "B",
+     "text": "16383"
+    },
+    {
+     "key": "C",
+     "text": "16382"
+    },
+    {
+     "key": "D",
+     "text": "8190"
+    }
+   ]
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "Write the dotted-decimal subnet mask for /18.",
+   "topic": "Subnetting",
+   "difficulty": "medium",
+   "correct_answer": [
+    "255.255.192.0"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "A /18 IPv4 prefix leaves 14 host bits.",
+   "topic": "Subnetting",
+   "difficulty": "medium",
+   "correct_answer": true,
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "How many usable IPv4 host addresses does a /19 network have?",
+   "topic": "Subnetting",
+   "difficulty": "hard",
+   "correct_answer": [
+    "D"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "8192"
+    },
+    {
+     "key": "B",
+     "text": "8191"
+    },
+    {
+     "key": "C",
+     "text": "4094"
+    },
+    {
+     "key": "D",
+     "text": "8190"
+    }
+   ]
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "Write the dotted-decimal subnet mask for /19.",
+   "topic": "Subnetting",
+   "difficulty": "hard",
+   "correct_answer": [
+    "255.255.224.0"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "A /19 IPv4 prefix leaves 14 host bits.",
+   "topic": "Subnetting",
+   "difficulty": "hard",
+   "correct_answer": false,
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "How many usable IPv4 host addresses does a /20 network have?",
+   "topic": "Subnetting",
+   "difficulty": "easy",
+   "correct_answer": [
+    "A"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "4094"
+    },
+    {
+     "key": "B",
+     "text": "4096"
+    },
+    {
+     "key": "C",
+     "text": "4095"
+    },
+    {
+     "key": "D",
+     "text": "2046"
+    }
+   ]
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "Write the dotted-decimal subnet mask for /20.",
+   "topic": "Subnetting",
+   "difficulty": "easy",
+   "correct_answer": [
+    "255.255.240.0"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "A /20 IPv4 prefix leaves 12 host bits.",
+   "topic": "Subnetting",
+   "difficulty": "easy",
+   "correct_answer": true,
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "How many usable IPv4 host addresses does a /21 network have?",
+   "topic": "Subnetting",
+   "difficulty": "medium",
+   "correct_answer": [
+    "B"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "2048"
+    },
+    {
+     "key": "B",
+     "text": "2046"
+    },
+    {
+     "key": "C",
+     "text": "2047"
+    },
+    {
+     "key": "D",
+     "text": "1022"
+    }
+   ]
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "Write the dotted-decimal subnet mask for /21.",
+   "topic": "Subnetting",
+   "difficulty": "medium",
+   "correct_answer": [
+    "255.255.248.0"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "A /21 IPv4 prefix leaves 12 host bits.",
+   "topic": "Subnetting",
+   "difficulty": "medium",
+   "correct_answer": false,
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "How many usable IPv4 host addresses does a /22 network have?",
+   "topic": "Subnetting",
+   "difficulty": "hard",
+   "correct_answer": [
+    "C"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "1024"
+    },
+    {
+     "key": "B",
+     "text": "1023"
+    },
+    {
+     "key": "C",
+     "text": "1022"
+    },
+    {
+     "key": "D",
+     "text": "510"
+    }
+   ]
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "Write the dotted-decimal subnet mask for /22.",
+   "topic": "Subnetting",
+   "difficulty": "hard",
+   "correct_answer": [
+    "255.255.252.0"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "A /22 IPv4 prefix leaves 10 host bits.",
+   "topic": "Subnetting",
+   "difficulty": "hard",
+   "correct_answer": true,
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "How many usable IPv4 host addresses does a /23 network have?",
+   "topic": "Subnetting",
+   "difficulty": "easy",
+   "correct_answer": [
+    "D"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "512"
+    },
+    {
+     "key": "B",
+     "text": "511"
+    },
+    {
+     "key": "C",
+     "text": "254"
+    },
+    {
+     "key": "D",
+     "text": "510"
+    }
+   ]
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "Write the dotted-decimal subnet mask for /23.",
+   "topic": "Subnetting",
+   "difficulty": "easy",
+   "correct_answer": [
+    "255.255.254.0"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "A /23 IPv4 prefix leaves 10 host bits.",
+   "topic": "Subnetting",
+   "difficulty": "easy",
+   "correct_answer": false,
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "How many usable IPv4 host addresses does a /24 network have?",
+   "topic": "Subnetting",
+   "difficulty": "medium",
+   "correct_answer": [
+    "A"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "254"
+    },
+    {
+     "key": "B",
+     "text": "256"
+    },
+    {
+     "key": "C",
+     "text": "255"
+    },
+    {
+     "key": "D",
+     "text": "126"
+    }
+   ]
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "Write the dotted-decimal subnet mask for /24.",
+   "topic": "Subnetting",
+   "difficulty": "medium",
+   "correct_answer": [
+    "255.255.255.0"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "A /24 IPv4 prefix leaves 8 host bits.",
+   "topic": "Subnetting",
+   "difficulty": "medium",
+   "correct_answer": true,
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "How many usable IPv4 host addresses does a /25 network have?",
+   "topic": "Subnetting",
+   "difficulty": "hard",
+   "correct_answer": [
+    "B"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "128"
+    },
+    {
+     "key": "B",
+     "text": "126"
+    },
+    {
+     "key": "C",
+     "text": "127"
+    },
+    {
+     "key": "D",
+     "text": "62"
+    }
+   ]
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "Write the dotted-decimal subnet mask for /25.",
+   "topic": "Subnetting",
+   "difficulty": "hard",
+   "correct_answer": [
+    "255.255.255.128"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "A /25 IPv4 prefix leaves 8 host bits.",
+   "topic": "Subnetting",
+   "difficulty": "hard",
+   "correct_answer": false,
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "How many usable IPv4 host addresses does a /26 network have?",
+   "topic": "Subnetting",
+   "difficulty": "easy",
+   "correct_answer": [
+    "C"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "64"
+    },
+    {
+     "key": "B",
+     "text": "63"
+    },
+    {
+     "key": "C",
+     "text": "62"
+    },
+    {
+     "key": "D",
+     "text": "30"
+    }
+   ]
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "Write the dotted-decimal subnet mask for /26.",
+   "topic": "Subnetting",
+   "difficulty": "easy",
+   "correct_answer": [
+    "255.255.255.192"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "A /26 IPv4 prefix leaves 6 host bits.",
+   "topic": "Subnetting",
+   "difficulty": "easy",
+   "correct_answer": true,
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "How many usable IPv4 host addresses does a /27 network have?",
+   "topic": "Subnetting",
+   "difficulty": "medium",
+   "correct_answer": [
+    "D"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "32"
+    },
+    {
+     "key": "B",
+     "text": "31"
+    },
+    {
+     "key": "C",
+     "text": "14"
+    },
+    {
+     "key": "D",
+     "text": "30"
+    }
+   ]
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "Write the dotted-decimal subnet mask for /27.",
+   "topic": "Subnetting",
+   "difficulty": "medium",
+   "correct_answer": [
+    "255.255.255.224"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "A /27 IPv4 prefix leaves 6 host bits.",
+   "topic": "Subnetting",
+   "difficulty": "medium",
+   "correct_answer": false,
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "How many usable IPv4 host addresses does a /28 network have?",
+   "topic": "Subnetting",
+   "difficulty": "hard",
+   "correct_answer": [
+    "A"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "14"
+    },
+    {
+     "key": "B",
+     "text": "16"
+    },
+    {
+     "key": "C",
+     "text": "15"
+    },
+    {
+     "key": "D",
+     "text": "6"
+    }
+   ]
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "Write the dotted-decimal subnet mask for /28.",
+   "topic": "Subnetting",
+   "difficulty": "hard",
+   "correct_answer": [
+    "255.255.255.240"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "A /28 IPv4 prefix leaves 4 host bits.",
+   "topic": "Subnetting",
+   "difficulty": "hard",
+   "correct_answer": true,
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "mcq",
+   "question_text": "How many usable IPv4 host addresses does a /29 network have?",
+   "topic": "Subnetting",
+   "difficulty": "easy",
+   "correct_answer": [
+    "B"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1",
+   "options": [
+    {
+     "key": "A",
+     "text": "8"
+    },
+    {
+     "key": "B",
+     "text": "6"
+    },
+    {
+     "key": "C",
+     "text": "7"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ]
+  },
+  {
+   "question_type": "short_answer",
+   "question_text": "Write the dotted-decimal subnet mask for /29.",
+   "topic": "Subnetting",
+   "difficulty": "easy",
+   "correct_answer": [
+    "255.255.255.248"
+   ],
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "3"
+  },
+  {
+   "question_type": "true_false",
+   "question_text": "A /29 IPv4 prefix leaves 4 host bits.",
+   "topic": "Subnetting",
+   "difficulty": "easy",
+   "correct_answer": false,
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "1"
+  },
+  {
+   "question_type": "multiple_select",
+   "question_text": "Select the transport-layer protocols: TCP, IP, UDP, ARP.",
+   "topic": "Protocols",
+   "difficulty": "easy",
+   "correct_answer": [
+    "A",
+    "C"
+   ],
+   "tags": [
+    "protocols"
+   ],
+   "marks": "3",
+   "options": [
+    {
+     "key": "A",
+     "text": "TCP"
+    },
+    {
+     "key": "B",
+     "text": "IP"
+    },
+    {
+     "key": "C",
+     "text": "UDP"
+    },
+    {
+     "key": "D",
+     "text": "ARP"
+    }
+   ]
+  },
+  {
+   "question_type": "multiple_select",
+   "question_text": "Select the transport-layer protocols: SCTP, ARP, TCP, ICMP.",
+   "topic": "Protocols",
+   "difficulty": "medium",
+   "correct_answer": [
+    "A",
+    "C"
+   ],
+   "tags": [
+    "protocols"
+   ],
+   "marks": "3",
+   "options": [
+    {
+     "key": "A",
+     "text": "SCTP"
+    },
+    {
+     "key": "B",
+     "text": "ARP"
+    },
+    {
+     "key": "C",
+     "text": "TCP"
+    },
+    {
+     "key": "D",
+     "text": "ICMP"
+    }
+   ]
+  },
+  {
+   "question_type": "multiple_select",
+   "question_text": "Select the transport-layer protocols: SCTP, ICMP, UDP, Ethernet.",
+   "topic": "Protocols",
+   "difficulty": "hard",
+   "correct_answer": [
+    "A",
+    "C"
+   ],
+   "tags": [
+    "protocols"
+   ],
+   "marks": "3",
+   "options": [
+    {
+     "key": "A",
+     "text": "SCTP"
+    },
+    {
+     "key": "B",
+     "text": "ICMP"
+    },
+    {
+     "key": "C",
+     "text": "UDP"
+    },
+    {
+     "key": "D",
+     "text": "Ethernet"
+    }
+   ]
+  },
+  {
+   "question_type": "multiple_select",
+   "question_text": "Select the transport-layer protocols: TCP, Ethernet, UDP, PPP.",
+   "topic": "Protocols",
+   "difficulty": "easy",
+   "correct_answer": [
+    "A",
+    "C"
+   ],
+   "tags": [
+    "protocols"
+   ],
+   "marks": "3",
+   "options": [
+    {
+     "key": "A",
+     "text": "TCP"
+    },
+    {
+     "key": "B",
+     "text": "Ethernet"
+    },
+    {
+     "key": "C",
+     "text": "UDP"
+    },
+    {
+     "key": "D",
+     "text": "PPP"
+    }
+   ]
+  },
+  {
+   "question_type": "multiple_select",
+   "question_text": "Select the transport-layer protocols: SCTP, PPP, TCP, IGMP.",
+   "topic": "Protocols",
+   "difficulty": "medium",
+   "correct_answer": [
+    "A",
+    "C"
+   ],
+   "tags": [
+    "protocols"
+   ],
+   "marks": "3",
+   "options": [
+    {
+     "key": "A",
+     "text": "SCTP"
+    },
+    {
+     "key": "B",
+     "text": "PPP"
+    },
+    {
+     "key": "C",
+     "text": "TCP"
+    },
+    {
+     "key": "D",
+     "text": "IGMP"
+    }
+   ]
+  },
+  {
+   "question_type": "multiple_select",
+   "question_text": "Select the transport-layer protocols: SCTP, IGMP, UDP, IP.",
+   "topic": "Protocols",
+   "difficulty": "hard",
+   "correct_answer": [
+    "A",
+    "C"
+   ],
+   "tags": [
+    "protocols"
+   ],
+   "marks": "3",
+   "options": [
+    {
+     "key": "A",
+     "text": "SCTP"
+    },
+    {
+     "key": "B",
+     "text": "IGMP"
+    },
+    {
+     "key": "C",
+     "text": "UDP"
+    },
+    {
+     "key": "D",
+     "text": "IP"
+    }
+   ]
+  },
+  {
+   "question_type": "multiple_select",
+   "question_text": "Select the transport-layer protocols: TCP, IP, UDP, ICMP.",
+   "topic": "Protocols",
+   "difficulty": "easy",
+   "correct_answer": [
+    "A",
+    "C"
+   ],
+   "tags": [
+    "protocols"
+   ],
+   "marks": "3",
+   "options": [
+    {
+     "key": "A",
+     "text": "TCP"
+    },
+    {
+     "key": "B",
+     "text": "IP"
+    },
+    {
+     "key": "C",
+     "text": "UDP"
+    },
+    {
+     "key": "D",
+     "text": "ICMP"
+    }
+   ]
+  },
+  {
+   "question_type": "multiple_select",
+   "question_text": "Select the transport-layer protocols: SCTP, ARP, TCP, Ethernet.",
+   "topic": "Protocols",
+   "difficulty": "medium",
+   "correct_answer": [
+    "A",
+    "C"
+   ],
+   "tags": [
+    "protocols"
+   ],
+   "marks": "3",
+   "options": [
+    {
+     "key": "A",
+     "text": "SCTP"
+    },
+    {
+     "key": "B",
+     "text": "ARP"
+    },
+    {
+     "key": "C",
+     "text": "TCP"
+    },
+    {
+     "key": "D",
+     "text": "Ethernet"
+    }
+   ]
+  },
+  {
+   "question_type": "multiple_select",
+   "question_text": "Select the transport-layer protocols: SCTP, ICMP, UDP, PPP.",
+   "topic": "Protocols",
+   "difficulty": "hard",
+   "correct_answer": [
+    "A",
+    "C"
+   ],
+   "tags": [
+    "protocols"
+   ],
+   "marks": "3",
+   "options": [
+    {
+     "key": "A",
+     "text": "SCTP"
+    },
+    {
+     "key": "B",
+     "text": "ICMP"
+    },
+    {
+     "key": "C",
+     "text": "UDP"
+    },
+    {
+     "key": "D",
+     "text": "PPP"
+    }
+   ]
+  },
+  {
+   "question_type": "multiple_select",
+   "question_text": "Select the transport-layer protocols: TCP, Ethernet, UDP, IGMP.",
+   "topic": "Protocols",
+   "difficulty": "easy",
+   "correct_answer": [
+    "A",
+    "C"
+   ],
+   "tags": [
+    "protocols"
+   ],
+   "marks": "3",
+   "options": [
+    {
+     "key": "A",
+     "text": "TCP"
+    },
+    {
+     "key": "B",
+     "text": "Ethernet"
+    },
+    {
+     "key": "C",
+     "text": "UDP"
+    },
+    {
+     "key": "D",
+     "text": "IGMP"
+    }
+   ]
+  },
+  {
+   "question_type": "multiple_select",
+   "question_text": "Select the transport-layer protocols: SCTP, PPP, TCP, IP.",
+   "topic": "Protocols",
+   "difficulty": "medium",
+   "correct_answer": [
+    "A",
+    "C"
+   ],
+   "tags": [
+    "protocols"
+   ],
+   "marks": "3",
+   "options": [
+    {
+     "key": "A",
+     "text": "SCTP"
+    },
+    {
+     "key": "B",
+     "text": "PPP"
+    },
+    {
+     "key": "C",
+     "text": "TCP"
+    },
+    {
+     "key": "D",
+     "text": "IP"
+    }
+   ]
+  },
+  {
+   "question_type": "multiple_select",
+   "question_text": "Select the transport-layer protocols: SCTP, IGMP, UDP, ARP.",
+   "topic": "Protocols",
+   "difficulty": "hard",
+   "correct_answer": [
+    "A",
+    "C"
+   ],
+   "tags": [
+    "protocols"
+   ],
+   "marks": "3",
+   "options": [
+    {
+     "key": "A",
+     "text": "SCTP"
+    },
+    {
+     "key": "B",
+     "text": "IGMP"
+    },
+    {
+     "key": "C",
+     "text": "UDP"
+    },
+    {
+     "key": "D",
+     "text": "ARP"
+    }
+   ]
+  },
+  {
+   "question_type": "descriptive",
+   "question_text": "Explain port multiplexing, with a suitable example.",
+   "topic": "Ports",
+   "difficulty": "easy",
+   "correct_answer": null,
+   "tags": [
+    "ports"
+   ],
+   "marks": "5"
+  },
+  {
+   "question_type": "descriptive",
+   "question_text": "Explain the role of well-known ports, with a suitable example.",
+   "topic": "Ports",
+   "difficulty": "medium",
+   "correct_answer": null,
+   "tags": [
+    "ports"
+   ],
+   "marks": "5"
+  },
+  {
+   "question_type": "descriptive",
+   "question_text": "Explain how NAT uses port numbers, with a suitable example.",
+   "topic": "Ports",
+   "difficulty": "hard",
+   "correct_answer": null,
+   "tags": [
+    "ports"
+   ],
+   "marks": "5"
+  },
+  {
+   "question_type": "descriptive",
+   "question_text": "Explain CIDR, with a suitable example.",
+   "topic": "Subnetting",
+   "difficulty": "easy",
+   "correct_answer": null,
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "5"
+  },
+  {
+   "question_type": "descriptive",
+   "question_text": "Explain variable length subnet masking, with a suitable example.",
+   "topic": "Subnetting",
+   "difficulty": "medium",
+   "correct_answer": null,
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "5"
+  },
+  {
+   "question_type": "descriptive",
+   "question_text": "Explain route aggregation, with a suitable example.",
+   "topic": "Subnetting",
+   "difficulty": "hard",
+   "correct_answer": null,
+   "tags": [
+    "subnetting"
+   ],
+   "marks": "5"
+  },
+  {
+   "question_type": "descriptive",
+   "question_text": "Explain the TCP three-way handshake, with a suitable example.",
+   "topic": "Protocols",
+   "difficulty": "easy",
+   "correct_answer": null,
+   "tags": [
+    "protocols"
+   ],
+   "marks": "5"
+  },
+  {
+   "question_type": "descriptive",
+   "question_text": "Explain TCP congestion control, with a suitable example.",
+   "topic": "Protocols",
+   "difficulty": "medium",
+   "correct_answer": null,
+   "tags": [
+    "protocols"
+   ],
+   "marks": "5"
+  },
+  {
+   "question_type": "descriptive",
+   "question_text": "Explain how ARP resolves an address, with a suitable example.",
+   "topic": "Protocols",
+   "difficulty": "hard",
+   "correct_answer": null,
+   "tags": [
+    "protocols"
+   ],
+   "marks": "5"
+  },
+  {
+   "question_type": "descriptive",
+   "question_text": "Explain DNS resolution, with a suitable example.",
+   "topic": "Protocols",
+   "difficulty": "easy",
+   "correct_answer": null,
+   "tags": [
+    "protocols"
+   ],
+   "marks": "5"
+  },
+  {
+   "question_type": "descriptive",
+   "question_text": "Explain differences between TCP and UDP, with a suitable example.",
+   "topic": "Protocols",
+   "difficulty": "medium",
+   "correct_answer": null,
+   "tags": [
+    "protocols"
+   ],
+   "marks": "5"
+  },
+  {
+   "question_type": "descriptive",
+   "question_text": "Explain IP fragmentation, with a suitable example.",
+   "topic": "Protocols",
+   "difficulty": "hard",
+   "correct_answer": null,
+   "tags": [
+    "protocols"
+   ],
+   "marks": "5"
+  }
+ ]
+}

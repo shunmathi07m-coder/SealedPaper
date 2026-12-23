@@ -1,0 +1,106 @@
+{
+  "status": "FAILED",
+  "verified": false,
+  "generation_id": "GEN-1",
+  "checks": [
+    {
+      "check": "manifest_hash",
+      "result": "FAIL",
+      "explanation": "manifest_hash does not match content"
+    },
+    {
+      "check": "manifest_signature",
+      "result": "PASS",
+      "explanation": null
+    },
+    {
+      "check": "question_bank_commitment",
+      "result": "PASS",
+      "explanation": null
+    },
+    {
+      "check": "blueprint_commitment",
+      "result": "PASS",
+      "explanation": null
+    },
+    {
+      "check": "server_randomness_reveal",
+      "result": "PASS",
+      "explanation": null
+    },
+    {
+      "check": "contributor_randomness_reveal",
+      "result": "PASS",
+      "explanation": null
+    },
+    {
+      "check": "contributor_signature",
+      "result": "PASS",
+      "explanation": null
+    },
+    {
+      "check": "external_randomness",
+      "result": "PASS",
+      "explanation": null
+    },
+    {
+      "check": "seed_derivation",
+      "result": "PASS",
+      "explanation": null
+    },
+    {
+      "check": "seed_commitment",
+      "result": "PASS",
+      "explanation": null
+    },
+    {
+      "check": "questions_in_committed_bank",
+      "result": "PASS",
+      "explanation": null
+    },
+    {
+      "check": "blueprint_conformance",
+      "result": "PASS",
+      "explanation": null
+    },
+    {
+      "check": "question_order_reproduction",
+      "result": "FAIL",
+      "explanation": "question order cannot be reproduced from the seed"
+    },
+    {
+      "check": "delivered_paper",
+      "result": "FAIL",
+      "explanation": "delivered paper differs from the manifest"
+    }
+  ],
+  "failed_checks": [
+    "manifest_hash",
+    "question_order_reproduction",
+    "delivered_paper"
+  ],
+  "explanations": [
+    "manifest_hash: manifest_hash does not match content",
+    "question_order_reproduction: question order cannot be reproduced from the seed",
+    "delivered_paper: delivered paper differs from the manifest"
+  ],
+  "hashes": {
+    "manifest_hash": "f80b6b5342f674e25621e2b91183ff54d0e1791e0a89e4ba09e6187ca4cd1945",
+    "question_bank_hash": "d4263ee281fd8e123a104ca8584679ba6ff68af53f894e4600e0a780eb48728c",
+    "blueprint_hash": "fb9d78fb54aec3ec3cb9dff7ccfee8e5bd58d6046fa7c2ddaafc1c668d64143d",
+    "seed_commitment": "cd0328e75db5fc914a06308bab97c58437c7502206cc0109421846b304d74074"
+  },
+  "randomness_source": {
+    "source_id": "local-os-csprng",
+    "description": "Server secret from Python `secrets` (operating-system CSPRNG)",
+    "is_independent_public_vrf": false,
+    "limitations": [
+      "Not a public VRF: no third party can prove how the server secret was produced.",
+      "The server operator knows all inputs after reveal and can predict the paper before release.",
+      "A participant can abort by withholding a reveal; aborts are recorded, not prevented.",
+      "Collusion between the server operator and the contributor defeats the independence claim."
+    ],
+    "external": null
+  },
+  "verified_at": "2026-12-23T07:39:44.541684+00:00"
+}

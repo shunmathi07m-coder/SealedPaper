@@ -1,0 +1,25 @@
+{
+  "exam_id": 1,
+  "question_bank_id": 1,
+  "subject": "Computer Networks",
+  "name": "Computer Networks - Quiz",
+  "duration_minutes": 15,
+  "total_marks": "10",
+  "total_questions": 10,
+  "sections": [
+    {
+      "name": "MCQ",
+      "question_count": 10,
+      "marks_per_question": "1",
+      "question_types": [
+        "mcq"
+      ],
+      "negative_marks": "0"
+    }
+  ],
+  "difficulty_distribution": {
+    "easy": 50,
+    "medium": 30,
+    "hard": 20
+  }
+}

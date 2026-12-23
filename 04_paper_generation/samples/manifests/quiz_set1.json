@@ -1,0 +1,179 @@
+{
+  "manifest_version": 1,
+  "paper_id": "164a0e24-deca-4810-b92d-4470d15e63d8",
+  "generation_id": "eba5c359-4494-41b5-835d-bf0ac6326546",
+  "batch_id": "66b6454e-d9e1-4e77-a5c0-e545cd590517",
+  "exam_id": 1,
+  "question_bank_id": 1,
+  "question_bank_version": 2,
+  "blueprint_id": 2,
+  "blueprint_version": 1,
+  "set_number": 1,
+  "selected_question_ids": [
+    100,
+    67,
+    4,
+    10,
+    19,
+    136,
+    73,
+    25,
+    49,
+    52
+  ],
+  "question_ordering": [
+    {
+      "position": 1,
+      "section": "MCQ",
+      "question_id": 100,
+      "question_version": 1,
+      "option_order": [
+        "C",
+        "D",
+        "B",
+        "A"
+      ]
+    },
+    {
+      "position": 2,
+      "section": "MCQ",
+      "question_id": 67,
+      "question_version": 1,
+      "option_order": [
+        "A",
+        "C",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "position": 3,
+      "section": "MCQ",
+      "question_id": 4,
+      "question_version": 1,
+      "option_order": [
+        "D",
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "position": 4,
+      "section": "MCQ",
+      "question_id": 10,
+      "question_version": 1,
+      "option_order": [
+        "A",
+        "C",
+        "D",
+        "B"
+      ]
+    },
+    {
+      "position": 5,
+      "section": "MCQ",
+      "question_id": 19,
+      "question_version": 1,
+      "option_order": [
+        "A",
+        "C",
+        "D",
+        "B"
+      ]
+    },
+    {
+      "position": 6,
+      "section": "MCQ",
+      "question_id": 136,
+      "question_version": 1,
+      "option_order": [
+        "C",
+        "D",
+        "B",
+        "A"
+      ]
+    },
+    {
+      "position": 7,
+      "section": "MCQ",
+      "question_id": 73,
+      "question_version": 1,
+      "option_order": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "position": 8,
+      "section": "MCQ",
+      "question_id": 25,
+      "question_version": 1,
+      "option_order": [
+        "C",
+        "A",
+        "D",
+        "B"
+      ]
+    },
+    {
+      "position": 9,
+      "section": "MCQ",
+      "question_id": 49,
+      "question_version": 1,
+      "option_order": [
+        "B",
+        "D",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "position": 10,
+      "section": "MCQ",
+      "question_id": 52,
+      "question_version": 1,
+      "option_order": [
+        "C",
+        "B",
+        "D",
+        "A"
+      ]
+    }
+  ],
+  "marks_distribution": {
+    "total": "10.00",
+    "sections": [
+      {
+        "name": "MCQ",
+        "questions": 10,
+        "marks_per_question": "1",
+        "marks": "10"
+      }
+    ]
+  },
+  "difficulty_distribution": {
+    "easy": 5,
+    "hard": 2,
+    "medium": 3
+  },
+  "topic_distribution": {
+    "Ports": 7,
+    "Subnetting": 3
+  },
+  "question_type_distribution": {
+    "mcq": 10
+  },
+  "generation_timestamp": "2026-12-23T07:23:35.635643+00:00",
+  "generation_algorithm_version": "sp-select-1",
+  "shuffle_options": true,
+  "seed": {
+    "seed_id": "6c69f792-9cb5-428e-a019-4d5b2dd009a8",
+    "source": "system",
+    "reference": null,
+    "variant_index": 0,
+    "attempt": 0
+  }
+}

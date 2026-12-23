@@ -1,0 +1,10 @@
+{
+  "algorithm": "AES-256-GCM",
+  "nonce_hex": "00bcfb71384adac22c4e8279",
+  "context": {
+    "paper_id": "PAPER-CS401-001",
+    "plaintext_hash": "0d3d8c0bfbfcb7a6655c6fff2cbc3f8b4effadbad003afec4a530c6b9b8db271"
+  },
+  "ciphertext_sha256": "f1f007f2a5fb7a547b853a4b367401818726bfca782b9f16ba27dccfb4a31572",
+  "note": "No key is stored. This sample cannot be decrypted after the script exits."
+}

@@ -1,0 +1,623 @@
+{
+  "manifest_version": 1,
+  "paper_id": "093ad5f1-82bf-4383-9e19-489a668fd5f9",
+  "generation_id": "df268ffd-54fc-49a5-8cb5-c856a0870116",
+  "batch_id": "2c8cd596-2711-4e56-9c5f-f47ff3b51fc8",
+  "exam_id": 1,
+  "question_bank_id": 1,
+  "question_bank_version": 2,
+  "blueprint_id": 1,
+  "blueprint_version": 1,
+  "set_number": 1,
+  "selected_question_ids": [
+    93,
+    130,
+    38,
+    5,
+    103,
+    61,
+    19,
+    90,
+    43,
+    102,
+    11,
+    76,
+    64,
+    67,
+    118,
+    28,
+    32,
+    29,
+    121,
+    85,
+    78,
+    132,
+    13,
+    114,
+    75,
+    1,
+    138,
+    136,
+    4,
+    44,
+    110,
+    142,
+    36,
+    98,
+    72,
+    143,
+    149,
+    95,
+    113,
+    3,
+    146,
+    140,
+    45,
+    139,
+    145,
+    156,
+    160,
+    158,
+    162,
+    151
+  ],
+  "question_ordering": [
+    {
+      "position": 1,
+      "section": "Part A",
+      "question_id": 93,
+      "question_version": 1,
+      "option_order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "position": 2,
+      "section": "Part A",
+      "question_id": 130,
+      "question_version": 1,
+      "option_order": [
+        "A",
+        "B",
+        "D",
+        "C"
+      ]
+    },
+    {
+      "position": 3,
+      "section": "Part A",
+      "question_id": 38,
+      "question_version": 1,
+      "option_order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "position": 4,
+      "section": "Part A",
+      "question_id": 5,
+      "question_version": 1,
+      "option_order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "position": 5,
+      "section": "Part A",
+      "question_id": 103,
+      "question_version": 1,
+      "option_order": [
+        "C",
+        "B",
+        "A",
+        "D"
+      ]
+    },
+    {
+      "position": 6,
+      "section": "Part A",
+      "question_id": 61,
+      "question_version": 1,
+      "option_order": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "position": 7,
+      "section": "Part A",
+      "question_id": 19,
+      "question_version": 1,
+      "option_order": [
+        "B",
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "position": 8,
+      "section": "Part A",
+      "question_id": 90,
+      "question_version": 1,
+      "option_order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "position": 9,
+      "section": "Part A",
+      "question_id": 43,
+      "question_version": 1,
+      "option_order": [
+        "B",
+        "C",
+        "A",
+        "D"
+      ]
+    },
+    {
+      "position": 10,
+      "section": "Part A",
+      "question_id": 102,
+      "question_version": 1,
+      "option_order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "position": 11,
+      "section": "Part A",
+      "question_id": 11,
+      "question_version": 1,
+      "option_order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "position": 12,
+      "section": "Part A",
+      "question_id": 76,
+      "question_version": 1,
+      "option_order": [
+        "C",
+        "A",
+        "D",
+        "B"
+      ]
+    },
+    {
+      "position": 13,
+      "section": "Part A",
+      "question_id": 64,
+      "question_version": 1,
+      "option_order": [
+        "A",
+        "D",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "position": 14,
+      "section": "Part A",
+      "question_id": 67,
+      "question_version": 1,
+      "option_order": [
+        "B",
+        "C",
+        "A",
+        "D"
+      ]
+    },
+    {
+      "position": 15,
+      "section": "Part A",
+      "question_id": 118,
+      "question_version": 1,
+      "option_order": [
+        "C",
+        "D",
+        "A",
+        "B"
+      ]
+    },
+    {
+      "position": 16,
+      "section": "Part A",
+      "question_id": 28,
+      "question_version": 1,
+      "option_order": [
+        "A",
+        "D",
+        "C",
+        "B"
+      ]
+    },
+    {
+      "position": 17,
+      "section": "Part A",
+      "question_id": 32,
+      "question_version": 1,
+      "option_order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "position": 18,
+      "section": "Part A",
+      "question_id": 29,
+      "question_version": 1,
+      "option_order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "position": 19,
+      "section": "Part A",
+      "question_id": 121,
+      "question_version": 1,
+      "option_order": [
+        "A",
+        "D",
+        "C",
+        "B"
+      ]
+    },
+    {
+      "position": 20,
+      "section": "Part A",
+      "question_id": 85,
+      "question_version": 1,
+      "option_order": [
+        "C",
+        "D",
+        "B",
+        "A"
+      ]
+    },
+    {
+      "position": 21,
+      "section": "Part A",
+      "question_id": 78,
+      "question_version": 1,
+      "option_order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "position": 22,
+      "section": "Part A",
+      "question_id": 132,
+      "question_version": 1,
+      "option_order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "position": 23,
+      "section": "Part A",
+      "question_id": 13,
+      "question_version": 1,
+      "option_order": [
+        "B",
+        "A",
+        "D",
+        "C"
+      ]
+    },
+    {
+      "position": 24,
+      "section": "Part A",
+      "question_id": 114,
+      "question_version": 1,
+      "option_order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "position": 25,
+      "section": "Part A",
+      "question_id": 75,
+      "question_version": 1,
+      "option_order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "position": 26,
+      "section": "Part A",
+      "question_id": 1,
+      "question_version": 1,
+      "option_order": [
+        "B",
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "position": 27,
+      "section": "Part A",
+      "question_id": 138,
+      "question_version": 1,
+      "option_order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "position": 28,
+      "section": "Part A",
+      "question_id": 136,
+      "question_version": 1,
+      "option_order": [
+        "D",
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "position": 29,
+      "section": "Part A",
+      "question_id": 4,
+      "question_version": 1,
+      "option_order": [
+        "D",
+        "A",
+        "C",
+        "B"
+      ]
+    },
+    {
+      "position": 30,
+      "section": "Part A",
+      "question_id": 44,
+      "question_version": 1,
+      "option_order": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "position": 31,
+      "section": "Part B",
+      "question_id": 110,
+      "question_version": 1,
+      "option_order": []
+    },
+    {
+      "position": 32,
+      "section": "Part B",
+      "question_id": 142,
+      "question_version": 1,
+      "option_order": [
+        "B",
+        "C",
+        "A",
+        "D"
+      ]
+    },
+    {
+      "position": 33,
+      "section": "Part B",
+      "question_id": 36,
+      "question_version": 1,
+      "option_order": []
+    },
+    {
+      "position": 34,
+      "section": "Part B",
+      "question_id": 98,
+      "question_version": 1,
+      "option_order": []
+    },
+    {
+      "position": 35,
+      "section": "Part B",
+      "question_id": 72,
+      "question_version": 1,
+      "option_order": []
+    },
+    {
+      "position": 36,
+      "section": "Part B",
+      "question_id": 143,
+      "question_version": 1,
+      "option_order": [
+        "D",
+        "A",
+        "C",
+        "B"
+      ]
+    },
+    {
+      "position": 37,
+      "section": "Part B",
+      "question_id": 149,
+      "question_version": 1,
+      "option_order": [
+        "A",
+        "D",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "position": 38,
+      "section": "Part B",
+      "question_id": 95,
+      "question_version": 1,
+      "option_order": []
+    },
+    {
+      "position": 39,
+      "section": "Part B",
+      "question_id": 113,
+      "question_version": 1,
+      "option_order": []
+    },
+    {
+      "position": 40,
+      "section": "Part B",
+      "question_id": 3,
+      "question_version": 1,
+      "option_order": []
+    },
+    {
+      "position": 41,
+      "section": "Part B",
+      "question_id": 146,
+      "question_version": 1,
+      "option_order": [
+        "A",
+        "C",
+        "D",
+        "B"
+      ]
+    },
+    {
+      "position": 42,
+      "section": "Part B",
+      "question_id": 140,
+      "question_version": 1,
+      "option_order": [
+        "C",
+        "B",
+        "A",
+        "D"
+      ]
+    },
+    {
+      "position": 43,
+      "section": "Part B",
+      "question_id": 45,
+      "question_version": 1,
+      "option_order": []
+    },
+    {
+      "position": 44,
+      "section": "Part B",
+      "question_id": 139,
+      "question_version": 1,
+      "option_order": [
+        "A",
+        "C",
+        "D",
+        "B"
+      ]
+    },
+    {
+      "position": 45,
+      "section": "Part B",
+      "question_id": 145,
+      "question_version": 1,
+      "option_order": [
+        "B",
+        "D",
+        "C",
+        "A"
+      ]
+    },
+    {
+      "position": 46,
+      "section": "Part C",
+      "question_id": 156,
+      "question_version": 1,
+      "option_order": []
+    },
+    {
+      "position": 47,
+      "section": "Part C",
+      "question_id": 160,
+      "question_version": 1,
+      "option_order": []
+    },
+    {
+      "position": 48,
+      "section": "Part C",
+      "question_id": 158,
+      "question_version": 1,
+      "option_order": []
+    },
+    {
+      "position": 49,
+      "section": "Part C",
+      "question_id": 162,
+      "question_version": 1,
+      "option_order": []
+    },
+    {
+      "position": 50,
+      "section": "Part C",
+      "question_id": 151,
+      "question_version": 1,
+      "option_order": []
+    }
+  ],
+  "marks_distribution": {
+    "total": "100.00",
+    "sections": [
+      {
+        "name": "Part A",
+        "questions": 30,
+        "marks_per_question": "1",
+        "marks": "30"
+      },
+      {
+        "name": "Part B",
+        "questions": 15,
+        "marks_per_question": "3",
+        "marks": "45"
+      },
+      {
+        "name": "Part C",
+        "questions": 5,
+        "marks_per_question": "5",
+        "marks": "25"
+      }
+    ]
+  },
+  "difficulty_distribution": {
+    "easy": 20,
+    "hard": 10,
+    "medium": 20
+  },
+  "topic_distribution": {
+    "Ports": 20,
+    "Protocols": 10,
+    "Subnetting": 20
+  },
+  "question_type_distribution": {
+    "descriptive": 5,
+    "mcq": 16,
+    "multiple_select": 7,
+    "short_answer": 8,
+    "true_false": 14
+  },
+  "generation_timestamp": "2026-12-23T07:23:34.844211+00:00",
+  "generation_algorithm_version": "sp-select-1",
+  "shuffle_options": true,
+  "seed": {
+    "seed_id": "ea82baa4-782f-4002-b530-c2a391a0d387",
+    "source": "system",
+    "reference": null,
+    "variant_index": 0,
+    "attempt": 0
+  }
+}

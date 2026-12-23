@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "paper_id": "PAPER-1",
+  "generation_id": "GEN-1",
+  "exam_id": "EXAM-DEMO",
+  "question_bank_id": "QB-DEMO",
+  "question_bank_version": "1",
+  "question_bank_hash": "d4263ee281fd8e123a104ca8584679ba6ff68af53f894e4600e0a780eb48728c",
+  "blueprint_id": "BP-DEMO",
+  "blueprint_version": "1",
+  "blueprint_hash": "fb9d78fb54aec3ec3cb9dff7ccfee8e5bd58d6046fa7c2ddaafc1c668d64143d",
+  "generation_algorithm_version": "sp-hmac-select-1",
+  "randomness_protocol": "sealedpaper-commit-reveal-hkdf-sha256-v1",
+  "randomness_commitments": {
+    "session_id": "7da767d6-8835-4d69-84b9-ac05512e3e46",
+    "attempt_number": 1,
+    "release_not_before": "2026-12-24T07:39:44.473780+00:00",
+    "server": "910c4bb605f189de978b6c153c75044f6d380fec8a517b95c108229e073e5d61",
+    "contributor": {
+      "contributor_id": "contributor",
+      "commitment": "59dfe649d265d0429aa9c3facf3bcd1419f37beed8f17bf3bac5d0cda265189b",
+      "signature": "9e6e1bfa22559ea944d3327dec37cc6c17d867fcb744fb736fc68561c215dbd20435ba6d8abca81b1cf5329ae9b31973058f2937bb6a437af26120c733836000"
+    },
+    "prior_sessions": []
+  },
+  "randomness_source": {
+    "source_id": "local-os-csprng",
+    "description": "Server secret from Python `secrets` (operating-system CSPRNG)",
+    "is_independent_public_vrf": false,
+    "limitations": [
+      "Not a public VRF: no third party can prove how the server secret was produced.",
+      "The server operator knows all inputs after reveal and can predict the paper before release.",
+      "A participant can abort by withholding a reveal; aborts are recorded, not prevented.",
+      "Collusion between the server operator and the contributor defeats the independence claim."
+    ],
+    "external": null
+  },
+  "seed_id": "8ede7259-35a1-4fa9-9c95-69f451b34057",
+  "seed_commitment": "cd0328e75db5fc914a06308bab97c58437c7502206cc0109421846b304d74074",
+  "selected_question_ids": [
+    "Q004",
+    "Q009",
+    "Q010",
+    "Q013",
+    "Q019",
+    "Q024",
+    "Q028",
+    "Q039",
+    "Q040"
+  ],
+  "question_order": [
+    "Q004",
+    "Q028",
+    "Q040",
+    "Q024",
+    "Q019",
+    "Q013",
+    "Q009",
+    "Q039",
+    "Q010"
+  ],
+  "generation_timestamp": "2026-12-23T07:39:44.473780+00:00",
+  "manifest_hash": "f80b6b5342f674e25621e2b91183ff54d0e1791e0a89e4ba09e6187ca4cd1945"
+}

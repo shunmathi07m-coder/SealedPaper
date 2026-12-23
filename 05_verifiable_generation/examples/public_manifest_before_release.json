@@ -1,0 +1,14 @@
+{
+  "released": false,
+  "manifest_hash": "f80b6b5342f674e25621e2b91183ff54d0e1791e0a89e4ba09e6187ca4cd1945",
+  "manifest_signature": "c8e8bd0ccc85ba6ac14b57d8654384eec6d0e5c5caabf7e855586a51eb66868797465b846a86012ff5b0670feb4c72e99d70e34b3a1496f350a8fff639859c0a",
+  "server_public_key": "f9fa2bbb59954af1adc66b6a7bc8829752ddc8762a4859c672a9934ad109cc0c",
+  "commitments": {
+    "generation_id": "GEN-1",
+    "question_bank_hash": "d4263ee281fd8e123a104ca8584679ba6ff68af53f894e4600e0a780eb48728c",
+    "blueprint_hash": "fb9d78fb54aec3ec3cb9dff7ccfee8e5bd58d6046fa7c2ddaafc1c668d64143d",
+    "seed_commitment": "cd0328e75db5fc914a06308bab97c58437c7502206cc0109421846b304d74074",
+    "generation_timestamp": "2026-12-23T07:39:44.473780+00:00",
+    "server_randomness": "910c4bb605f189de978b6c153c75044f6d380fec8a517b95c108229e073e5d61"
+  }
+}
