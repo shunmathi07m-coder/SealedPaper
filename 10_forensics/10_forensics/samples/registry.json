@@ -1,0 +1,64 @@
+{
+  "assignments": [
+    {
+      "fingerprint_id": "FP-SAMPLE-C017",
+      "paper_id": "PAPER-1",
+      "centre_id": "CENTRE-017",
+      "exam_id": "EXAM-1",
+      "generation_id": "GEN-1",
+      "distributed_sha256": "d5787af41fed2ac8497cc6c3cd5f19fe926bc0c8a8eca73e825e00d8d4cdce7f",
+      "page_text_sha256": [
+        "ee7a3374c0bd75d10cf88e97ef274703e794d86805f80daa88d369b50c6e44b3",
+        "5da73d3d9629d111998f5ddabc35672ab11e3256b86e9f08785e56bd6c0a5f08",
+        "30975394151dc22abed40f1f3ed3a561ae2b3aef806f4bc8ea396a21d211ea68"
+      ],
+      "page_sizes_pt": [
+        [
+          595.3,
+          841.9
+        ],
+        [
+          595.3,
+          841.9
+        ],
+        [
+          595.3,
+          841.9
+        ]
+      ],
+      "commitments": [
+        {
+          "record_type": "paper_commitment",
+          "reference_id": "PAPER-1",
+          "expected_sha256": "6f14666ebb2d4d9f58d93c11102e9437640411846566c0931fe586a3dd0578f5"
+        },
+        {
+          "record_type": "question_bank_commitment",
+          "reference_id": "BANK-1",
+          "expected_sha256": "bbc34f17d48914261456c2690cc29a2e4fe86082eca058bc0de8af0bf1371a63"
+        },
+        {
+          "record_type": "blueprint_commitment",
+          "reference_id": "BLUEPRINT-1",
+          "expected_sha256": "5c593402f0a2e3c4fdb0cbef317d13d85b9c6ee0db11efd0d83f506f60bc17a4"
+        },
+        {
+          "record_type": "fingerprint_assignment",
+          "reference_id": "FP-SAMPLE-C017",
+          "expected_sha256": "7a68680d6bf4378c56f048b93437573f3c0128b2e7fd8a9013ff56a3d43a6126"
+        },
+        {
+          "record_type": "distribution_record",
+          "reference_id": "DIST-17",
+          "expected_sha256": "d828075ede276cec1a5aa91369c8fc035c5c70b3f9e55c92d88511d72e9f229b"
+        },
+        {
+          "record_type": "security_event",
+          "reference_id": "EVENT-1",
+          "expected_sha256": "affe3b488e3adfa145eb7aeb90cb24eba6287a469d96c674cde9437e6a2a360c"
+        }
+      ],
+      "distribution_consistent": true
+    }
+  ]
+}

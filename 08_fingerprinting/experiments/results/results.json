@@ -1,0 +1,214 @@
+{
+  "unmodified": {
+    "correct": 8,
+    "wrong": 0,
+    "not_attributed": 0,
+    "positives": 8,
+    "pattern_correct": 8,
+    "false_attributions": 0,
+    "negatives": 4,
+    "seconds_per_document": 4.5
+  },
+  "pdf_compression": {
+    "correct": 8,
+    "wrong": 0,
+    "not_attributed": 0,
+    "positives": 8,
+    "pattern_correct": 8,
+    "false_attributions": 0,
+    "negatives": 4,
+    "seconds_per_document": 3.9
+  },
+  "metadata_removal": {
+    "correct": 8,
+    "wrong": 0,
+    "not_attributed": 0,
+    "positives": 8,
+    "pattern_correct": 8,
+    "false_attributions": 0,
+    "negatives": 4,
+    "seconds_per_document": 3.9
+  },
+  "page_extraction": {
+    "correct": 8,
+    "wrong": 0,
+    "not_attributed": 0,
+    "positives": 8,
+    "pattern_correct": 8,
+    "false_attributions": 0,
+    "negatives": 4,
+    "seconds_per_document": 2.2
+  },
+  "page_reordering": {
+    "correct": 8,
+    "wrong": 0,
+    "not_attributed": 0,
+    "positives": 8,
+    "pattern_correct": 8,
+    "false_attributions": 0,
+    "negatives": 4,
+    "seconds_per_document": 3.8
+  },
+  "cropbox_crop_8pct": {
+    "correct": 8,
+    "wrong": 0,
+    "not_attributed": 0,
+    "positives": 8,
+    "pattern_correct": 8,
+    "false_attributions": 0,
+    "negatives": 4,
+    "seconds_per_document": 8.6
+  },
+  "image_150dpi_q80": {
+    "correct": 8,
+    "wrong": 0,
+    "not_attributed": 0,
+    "positives": 8,
+    "pattern_correct": 8,
+    "false_attributions": 0,
+    "negatives": 4,
+    "seconds_per_document": 3.8
+  },
+  "image_100dpi_q60": {
+    "correct": 8,
+    "wrong": 0,
+    "not_attributed": 0,
+    "positives": 8,
+    "pattern_correct": 8,
+    "false_attributions": 0,
+    "negatives": 4,
+    "seconds_per_document": 3.8
+  },
+  "image_72dpi_q50": {
+    "correct": 8,
+    "wrong": 0,
+    "not_attributed": 0,
+    "positives": 8,
+    "pattern_correct": 8,
+    "false_attributions": 0,
+    "negatives": 4,
+    "seconds_per_document": 3.8
+  },
+  "raster_crop_3pct": {
+    "correct": 8,
+    "wrong": 0,
+    "not_attributed": 0,
+    "positives": 8,
+    "pattern_correct": 8,
+    "false_attributions": 0,
+    "negatives": 4,
+    "seconds_per_document": 8.2
+  },
+  "raster_crop_8pct": {
+    "correct": 8,
+    "wrong": 0,
+    "not_attributed": 0,
+    "positives": 8,
+    "pattern_correct": 8,
+    "false_attributions": 0,
+    "negatives": 4,
+    "seconds_per_document": 7.8
+  },
+  "raster_crop_15pct": {
+    "correct": 8,
+    "wrong": 0,
+    "not_attributed": 0,
+    "positives": 8,
+    "pattern_correct": 8,
+    "false_attributions": 0,
+    "negatives": 4,
+    "seconds_per_document": 6.3
+  },
+  "raster_crop_22pct": {
+    "correct": 0,
+    "wrong": 0,
+    "not_attributed": 8,
+    "positives": 8,
+    "pattern_correct": 0,
+    "false_attributions": 0,
+    "negatives": 4,
+    "seconds_per_document": 6.4
+  },
+  "sim_print_scan_light": {
+    "correct": 8,
+    "wrong": 0,
+    "not_attributed": 0,
+    "positives": 8,
+    "pattern_correct": 8,
+    "false_attributions": 0,
+    "negatives": 4,
+    "seconds_per_document": 14.8
+  },
+  "sim_print_scan_moderate": {
+    "correct": 8,
+    "wrong": 0,
+    "not_attributed": 0,
+    "positives": 8,
+    "pattern_correct": 8,
+    "false_attributions": 0,
+    "negatives": 4,
+    "seconds_per_document": 14.9
+  },
+  "sim_print_scan_heavy": {
+    "correct": 8,
+    "wrong": 0,
+    "not_attributed": 0,
+    "positives": 8,
+    "pattern_correct": 8,
+    "false_attributions": 0,
+    "negatives": 4,
+    "seconds_per_document": 14.6
+  },
+  "sim_photo_perspective": {
+    "correct": 0,
+    "wrong": 0,
+    "not_attributed": 8,
+    "positives": 8,
+    "pattern_correct": 0,
+    "false_attributions": 0,
+    "negatives": 4,
+    "seconds_per_document": 15.1
+  },
+  "rotate_90": {
+    "correct": 0,
+    "wrong": 0,
+    "not_attributed": 8,
+    "positives": 8,
+    "pattern_correct": 0,
+    "false_attributions": 0,
+    "negatives": 4,
+    "seconds_per_document": 5.8
+  },
+  "background_cleanup": {
+    "correct": 4,
+    "wrong": 0,
+    "not_attributed": 4,
+    "positives": 8,
+    "pattern_correct": 4,
+    "false_attributions": 0,
+    "negatives": 4,
+    "seconds_per_document": 5.7
+  },
+  "collusion": {
+    "splice_two_copies": [
+      {
+        "outcome": "conflict",
+        "attributed_to": null
+      },
+      {
+        "outcome": "conflict",
+        "attributed_to": null
+      }
+    ],
+    "average_two_copies": [
+      {
+        "outcome": "inconclusive",
+        "attributed_to": null
+      },
+      {
+        "outcome": "inconclusive",
+        "attributed_to": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "outcome": "attributed",
+  "detected_fingerprint": "5eafaf1579f8f968",
+  "fingerprint_id": "dd132eb4-b729-4506-ba02-ecf3af7891a3",
+  "paper_id": "PAPER-1",
+  "exam_id": "EXAM-1",
+  "centre_id": "CENTRE-A",
+  "detection_method": [
+    "exact_document_hash",
+    "metadata_token",
+    "hidden_text_token",
+    "forensic_dot_pattern",
+    "printed_tracking_code"
+  ],
+  "evidence_quality": "exact_copy",
+  "confidence_score": 0.99,
+  "confidence_method": "Heuristic evidence score, NOT a probability of guilt or a calibrated likelihood. Exact SHA-256 match with an issued copy = 0.99. Otherwise: HMAC token in one channel = 0.70, in both metadata and page text = 0.75; dot pattern = 0.55 + 0.30*min(1, max(0, z-6)/14) where z is its correlation against unregistered decoy patterns; printed tracking code = 0.35. Agreeing sources combine as 1 - product(1 - c), capped at 0.97. The tracking code is not combined when a token or pattern exists. Conflicting sources give 0 and no attribution.",
+  "integrity": {
+    "status": "unmodified",
+    "uploaded_sha256": "188dffe5af5d8112b671eb1bf0ca5e6efae468d550ea1f2e39e051e10770346b",
+    "observations": []
+  },
+  "conflicting_candidates": [],
+  "page_analysis": [
+    {
+      "page_number": 1,
+      "code": "dd132eb4-b729-4506-ba02-ecf3af7891a3",
+      "best_score": 0.9699,
+      "z_score": 139.43,
+      "separation": 0.995
+    },
+    {
+      "page_number": 2,
+      "code": "dd132eb4-b729-4506-ba02-ecf3af7891a3",
+      "best_score": 0.9696,
+      "z_score": 139.45,
+      "separation": 0.995
+    },
+    {
+      "page_number": 3,
+      "code": "dd132eb4-b729-4506-ba02-ecf3af7891a3",
+      "best_score": 0.9681,
+      "z_score": 139.25,
+      "separation": 0.994
+    }
+  ],
+  "candidates_compared": 2,
+  "verification_timestamp": "2026-12-23T09:28:59.926039+00:00",
+  "limitations": [
+    "A match identifies which issued copy the material derives from, not who leaked it.",
+    "Tokens and tracking codes can be copied onto another document by a capable adversary.",
+    "The dot pattern can be destroyed by deliberate background cleanup, redrawing or retyping.",
+    "Camera photographs, strong perspective distortion and 90/180 degree rotation are not supported.",
+    "Colluding centres who compare or merge copies may defeat or confuse the fingerprint."
+  ]
+}

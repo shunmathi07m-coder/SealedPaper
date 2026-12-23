@@ -1,0 +1,189 @@
+{
+  "analysis_id": "d4eaf48b-e294-4435-b939-fc535aa26adf",
+  "investigation_id": "7c6d57e6-95e4-4ffb-8542-6c8d7c4047d8",
+  "completed_at": "2026-12-23T13:26:31.802523+00:00",
+  "document": {
+    "page_count": 1,
+    "width_px": 1067,
+    "height_px": 1410,
+    "format": "JPEG",
+    "exif_fields": 0
+  },
+  "checks": [
+    {
+      "name": "structure",
+      "performed": true,
+      "detail": "JPEG 1067x1410, 1 frame(s)",
+      "flag": null,
+      "strength": null
+    },
+    {
+      "name": "metadata",
+      "performed": true,
+      "detail": "0 EXIF field(s); values are not copied into findings",
+      "flag": "metadata_absent_or_removed",
+      "strength": "indicative"
+    },
+    {
+      "name": "compression",
+      "performed": true,
+      "detail": "estimated JPEG quality 70",
+      "flag": "lossy_recompression",
+      "strength": "indicative"
+    },
+    {
+      "name": "print_scan_degradation",
+      "performed": true,
+      "detail": "sharpness 113, noise 0.24 (uncalibrated heuristic)",
+      "flag": null,
+      "strength": null
+    },
+    {
+      "name": "page_outline",
+      "performed": true,
+      "detail": "a page-like quadrilateral with surrounding background was found",
+      "flag": "photographed_page",
+      "strength": "indicative"
+    },
+    {
+      "name": "text_extraction",
+      "performed": false,
+      "detail": "OCR text is not extracted from images",
+      "flag": null,
+      "strength": null
+    },
+    {
+      "name": "file_hash_vs_registered_copy",
+      "performed": true,
+      "detail": "differs from the registered copy (expected for scans, photos or re-saves)",
+      "flag": "not_byte_identical",
+      "strength": "observed"
+    },
+    {
+      "name": "page_sequence",
+      "performed": false,
+      "detail": "needs a text PDF and registered page hashes",
+      "flag": null,
+      "strength": null
+    },
+    {
+      "name": "page_dimensions",
+      "performed": false,
+      "detail": "needs a PDF and registered page sizes",
+      "flag": null,
+      "strength": null
+    }
+  ],
+  "blockchain": [
+    {
+      "record_type": "paper_commitment",
+      "reference_id": "PAPER-1",
+      "status": "VERIFIED",
+      "detail": "hash matches a confirmed record",
+      "expected_sha256": "6f14666ebb2d4d9f58d93c11102e9437640411846566c0931fe586a3dd0578f5",
+      "chain_sha256": "6f14666ebb2d4d9f58d93c11102e9437640411846566c0931fe586a3dd0578f5",
+      "tx_hash": "0xf9d344983317d943a40f1037483b07d6a977d3a2349b5a4d6d9cba3e950d1f63",
+      "confirmations": 40,
+      "block_number": 1000
+    },
+    {
+      "record_type": "question_bank_commitment",
+      "reference_id": "BANK-1",
+      "status": "VERIFIED",
+      "detail": "hash matches a confirmed record",
+      "expected_sha256": "bbc34f17d48914261456c2690cc29a2e4fe86082eca058bc0de8af0bf1371a63",
+      "chain_sha256": "bbc34f17d48914261456c2690cc29a2e4fe86082eca058bc0de8af0bf1371a63",
+      "tx_hash": "0xd1bb1fa6b8626bbcbc6d62d1e84fe57524d1c104de88d30b3c9aff9a3d2a8172",
+      "confirmations": 40,
+      "block_number": 1000
+    },
+    {
+      "record_type": "blueprint_commitment",
+      "reference_id": "BLUEPRINT-1",
+      "status": "VERIFIED",
+      "detail": "hash matches a confirmed record",
+      "expected_sha256": "5c593402f0a2e3c4fdb0cbef317d13d85b9c6ee0db11efd0d83f506f60bc17a4",
+      "chain_sha256": "5c593402f0a2e3c4fdb0cbef317d13d85b9c6ee0db11efd0d83f506f60bc17a4",
+      "tx_hash": "0xa40e86568ee1bf8334c8478170c26644ae237af21d2648b191160f064e36821a",
+      "confirmations": 40,
+      "block_number": 1000
+    },
+    {
+      "record_type": "fingerprint_assignment",
+      "reference_id": "FP-SAMPLE-C017",
+      "status": "VERIFIED",
+      "detail": "hash matches a confirmed record",
+      "expected_sha256": "7a68680d6bf4378c56f048b93437573f3c0128b2e7fd8a9013ff56a3d43a6126",
+      "chain_sha256": "7a68680d6bf4378c56f048b93437573f3c0128b2e7fd8a9013ff56a3d43a6126",
+      "tx_hash": "0xd244a23e15a4b0caf2d62af1c7205613b40ee9f2e134083882ff40f9946d7ccb",
+      "confirmations": 40,
+      "block_number": 1000
+    },
+    {
+      "record_type": "distribution_record",
+      "reference_id": "DIST-17",
+      "status": "VERIFIED",
+      "detail": "hash matches a confirmed record",
+      "expected_sha256": "d828075ede276cec1a5aa91369c8fc035c5c70b3f9e55c92d88511d72e9f229b",
+      "chain_sha256": "d828075ede276cec1a5aa91369c8fc035c5c70b3f9e55c92d88511d72e9f229b",
+      "tx_hash": "0xe498845fab62a580dfeedc33720649d8ed3ecf54eab6a7e34318befd1440d29b",
+      "confirmations": 40,
+      "block_number": 1000
+    },
+    {
+      "record_type": "security_event",
+      "reference_id": "EVENT-1",
+      "status": "VERIFIED",
+      "detail": "hash matches a confirmed record",
+      "expected_sha256": "affe3b488e3adfa145eb7aeb90cb24eba6287a469d96c674cde9437e6a2a360c",
+      "chain_sha256": "affe3b488e3adfa145eb7aeb90cb24eba6287a469d96c674cde9437e6a2a360c",
+      "tx_hash": "0x08344180c7f7bc26cac8496d6ff262d6cfdac3f34792b576047e7e4b48f1f77a",
+      "confirmations": 40,
+      "block_number": 1000
+    }
+  ],
+  "banner": "SAMPLE REPORT: simulated fingerprint and blockchain data, not evidence",
+  "matches": [
+    {
+      "fingerprint_id": "FP-SAMPLE-C017",
+      "method": "sample QR marker",
+      "quality": 0.75,
+      "authenticated": null,
+      "paper_id": "PAPER-1",
+      "centre_id": "CENTRE-017"
+    }
+  ],
+  "detections": [
+    {
+      "fingerprint_id": "FP-SAMPLE-C017",
+      "method": "sample QR marker",
+      "quality": 0.75,
+      "authenticated": null
+    }
+  ],
+  "assessment": {
+    "outcome": "Probable match",
+    "score": 84.2,
+    "reasons": [
+      "A single registered assignment matches, but at least one condition for confirmation is not met."
+    ],
+    "components": {
+      "detection_quality": 22.5,
+      "registered_match": 25,
+      "document_integrity": 5.0,
+      "blockchain": 15.0,
+      "distribution": 10,
+      "completeness": 6.7
+    },
+    "calibrated": false
+  },
+  "limitations": [
+    "SAMPLE DATA: produced with test doubles, not the Account 8/9 modules.",
+    "Read from a photograph of one page only.",
+    "Check not performed: text_extraction (OCR text is not extracted from images).",
+    "Check not performed: page_sequence (needs a text PDF and registered page hashes).",
+    "Check not performed: page_dimensions (needs a PDF and registered page sizes).",
+    "Alteration heuristics are uncalibrated and can give false results.",
+    "A fingerprint match is a technical association between a document and a registered copy. It does not prove who photographed, copied or leaked the paper."
+  ]
+}

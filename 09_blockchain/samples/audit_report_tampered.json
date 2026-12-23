@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-12-23T13:53:51.357934+00:00",
+  "paper_ref": "0x860aebf97de318c52c7655915b066d9b8c8c714bc126d6f6419d2fd5fd91c84a",
+  "SIMULATED": true,
+  "notice": "Illustrative data only. Not from any blockchain.",
+  "network": null,
+  "contract_address": null,
+  "verified_at_block": null,
+  "overall_result": "FAIL",
+  "summary": {
+    "MISMATCH": 1
+  },
+  "findings": [
+    {
+      "record_type": "paper",
+      "reference": "0x860aebf97de318c52c7655915b066d9b8c8c714bc126d6f6419d2fd5fd91c84a",
+      "result": "MISMATCH",
+      "mismatched_fields": [
+        "manifest_hash"
+      ],
+      "database": {
+        "exam_ref": "0x9aca69b4a3cecb0d883fc393685e49dee962a9c7d4ce0864dff8d9ccd0886c7e",
+        "generation_ref": "0xe8663ee682e1ad2a2f1129bf5a62755c7b39242357b7d5a4e588b15fa7f49478",
+        "question_bank_hash": "0xecb9b6ddb3eebf2be77cf8ddd2fb926af398d0bd896236071d0c3cd17096eca2",
+        "blueprint_hash": "0x2a24d755b4ea2f2fae7592a6d464424c0a1c175ec2e76166fc2dabc81ffdff21",
+        "manifest_hash": "0xf97652e2500270bc5fac4daef7e954c3b371befc99318c5a7e7051ccd5f4b662",
+        "generated_at": 1797984000
+      },
+      "on_chain": {
+        "exam_ref": "0x9aca69b4a3cecb0d883fc393685e49dee962a9c7d4ce0864dff8d9ccd0886c7e",
+        "generation_ref": "0xe8663ee682e1ad2a2f1129bf5a62755c7b39242357b7d5a4e588b15fa7f49478",
+        "question_bank_hash": "0xecb9b6ddb3eebf2be77cf8ddd2fb926af398d0bd896236071d0c3cd17096eca2",
+        "blueprint_hash": "0x2a24d755b4ea2f2fae7592a6d464424c0a1c175ec2e76166fc2dabc81ffdff21",
+        "manifest_hash": "0x4aefea6f74207462972d5b1ce93b1f4750f102403a7477da4792e9ade0d2039c",
+        "generated_at": 1797984000
+      },
+      "transactions": []
+    }
+  ]
+}

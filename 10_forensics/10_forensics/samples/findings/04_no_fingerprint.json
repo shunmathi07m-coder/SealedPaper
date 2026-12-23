@@ -1,0 +1,125 @@
+{
+  "analysis_id": "bacba37a-c70b-4ee2-bf0e-32ff2651eb41",
+  "investigation_id": "a0a8a5b3-84e7-4986-ba52-9a195f69c824",
+  "completed_at": "2026-12-23T13:26:31.839831+00:00",
+  "document": {
+    "backend": "pypdf",
+    "encrypted": false,
+    "page_count": 3,
+    "metadata": {
+      "Author": "SealedPaper sample generator",
+      "CreationDate": "D:20000101000000+00'00'",
+      "Creator": "anonymous",
+      "ModDate": "D:20000101000000+00'00'",
+      "Producer": "ReportLab PDF Library - (opensource)",
+      "Subject": "unspecified",
+      "Title": "SAMPLE examination paper (fictitious)",
+      "Trapped": "/False"
+    },
+    "embedded_files": 0,
+    "pages": [
+      {
+        "chars": 267,
+        "text_sha256": "ee7a3374c0bd75d10cf88e97ef274703e794d86805f80daa88d369b50c6e44b3",
+        "size_pt": [
+          595.3,
+          841.9
+        ],
+        "images": 0,
+        "rotated_text": true,
+        "watermark_keywords": true
+      },
+      {
+        "chars": 279,
+        "text_sha256": "5da73d3d9629d111998f5ddabc35672ab11e3256b86e9f08785e56bd6c0a5f08",
+        "size_pt": [
+          595.3,
+          841.9
+        ],
+        "images": 0,
+        "rotated_text": true,
+        "watermark_keywords": true
+      },
+      {
+        "chars": 282,
+        "text_sha256": "30975394151dc22abed40f1f3ed3a561ae2b3aef806f4bc8ea396a21d211ea68",
+        "size_pt": [
+          595.3,
+          841.9
+        ],
+        "images": 0,
+        "rotated_text": true,
+        "watermark_keywords": true
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "structure",
+      "performed": true,
+      "detail": "3 page(s), 0 embedded file(s), parsed with pypdf",
+      "flag": null,
+      "strength": null
+    },
+    {
+      "name": "incremental_updates",
+      "performed": true,
+      "detail": "1 end-of-file marker(s)",
+      "flag": null,
+      "strength": null
+    },
+    {
+      "name": "metadata",
+      "performed": true,
+      "detail": "fields present: Author, CreationDate, Creator, ModDate, Producer, Subject, Title, Trapped",
+      "flag": null,
+      "strength": null
+    },
+    {
+      "name": "text_extraction",
+      "performed": true,
+      "detail": "828 characters (content not retained)",
+      "flag": null,
+      "strength": null
+    },
+    {
+      "name": "image_content",
+      "performed": true,
+      "detail": "image-only pages: none",
+      "flag": null,
+      "strength": null
+    },
+    {
+      "name": "visible_watermark",
+      "performed": true,
+      "detail": "rotated text or watermark wording on pages: [1, 2, 3]; image-based watermarks are not detected by this check",
+      "flag": null,
+      "strength": null
+    }
+  ],
+  "blockchain": [],
+  "banner": "SAMPLE REPORT: simulated fingerprint and blockchain data, not evidence",
+  "matches": [],
+  "detections": [],
+  "assessment": {
+    "outcome": "No matching fingerprint detected",
+    "score": 20.0,
+    "reasons": [
+      "No fingerprint was detected. This does not show the document is unrelated."
+    ],
+    "components": {
+      "detection_quality": 0.0,
+      "registered_match": 0,
+      "document_integrity": 10,
+      "blockchain": 0,
+      "distribution": 0,
+      "completeness": 10.0
+    },
+    "calibrated": false
+  },
+  "limitations": [
+    "SAMPLE DATA: produced with test doubles, not the Account 8/9 modules.",
+    "Alteration heuristics are uncalibrated and can give false results.",
+    "A fingerprint match is a technical association between a document and a registered copy. It does not prove who photographed, copied or leaked the paper."
+  ]
+}

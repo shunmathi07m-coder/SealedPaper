@@ -1,0 +1,216 @@
+{
+  "analysis_id": "42404ee9-50d0-4e0d-9b3d-1f9b8a1ed78b",
+  "investigation_id": "dff5930e-e175-496c-8a63-8cb6140921f2",
+  "completed_at": "2026-12-23T13:26:31.637146+00:00",
+  "document": {
+    "backend": "pypdf",
+    "encrypted": false,
+    "page_count": 3,
+    "metadata": {
+      "Author": "SealedPaper sample generator",
+      "CreationDate": "D:20000101000000+00'00'",
+      "Creator": "anonymous",
+      "Keywords": "SAMPLE-FP:FP-SAMPLE-C017",
+      "ModDate": "D:20000101000000+00'00'",
+      "Producer": "ReportLab PDF Library - (opensource)",
+      "Subject": "unspecified",
+      "Title": "SAMPLE examination paper (fictitious)",
+      "Trapped": "/False"
+    },
+    "embedded_files": 0,
+    "pages": [
+      {
+        "chars": 267,
+        "text_sha256": "ee7a3374c0bd75d10cf88e97ef274703e794d86805f80daa88d369b50c6e44b3",
+        "size_pt": [
+          595.3,
+          841.9
+        ],
+        "images": 0,
+        "rotated_text": true,
+        "watermark_keywords": true
+      },
+      {
+        "chars": 279,
+        "text_sha256": "5da73d3d9629d111998f5ddabc35672ab11e3256b86e9f08785e56bd6c0a5f08",
+        "size_pt": [
+          595.3,
+          841.9
+        ],
+        "images": 0,
+        "rotated_text": true,
+        "watermark_keywords": true
+      },
+      {
+        "chars": 282,
+        "text_sha256": "30975394151dc22abed40f1f3ed3a561ae2b3aef806f4bc8ea396a21d211ea68",
+        "size_pt": [
+          595.3,
+          841.9
+        ],
+        "images": 0,
+        "rotated_text": true,
+        "watermark_keywords": true
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "structure",
+      "performed": true,
+      "detail": "3 page(s), 0 embedded file(s), parsed with pypdf",
+      "flag": null,
+      "strength": null
+    },
+    {
+      "name": "incremental_updates",
+      "performed": true,
+      "detail": "1 end-of-file marker(s)",
+      "flag": null,
+      "strength": null
+    },
+    {
+      "name": "metadata",
+      "performed": true,
+      "detail": "fields present: Author, CreationDate, Creator, Keywords, ModDate, Producer, Subject, Title, Trapped",
+      "flag": null,
+      "strength": null
+    },
+    {
+      "name": "text_extraction",
+      "performed": true,
+      "detail": "828 characters (content not retained)",
+      "flag": null,
+      "strength": null
+    },
+    {
+      "name": "image_content",
+      "performed": true,
+      "detail": "image-only pages: none",
+      "flag": null,
+      "strength": null
+    },
+    {
+      "name": "visible_watermark",
+      "performed": true,
+      "detail": "rotated text or watermark wording on pages: [1, 2, 3]; image-based watermarks are not detected by this check",
+      "flag": null,
+      "strength": null
+    },
+    {
+      "name": "file_hash_vs_registered_copy",
+      "performed": true,
+      "detail": "byte-identical to the registered copy",
+      "flag": null,
+      "strength": null
+    }
+  ],
+  "blockchain": [
+    {
+      "record_type": "paper_commitment",
+      "reference_id": "PAPER-1",
+      "status": "VERIFIED",
+      "detail": "hash matches a confirmed record",
+      "expected_sha256": "6f14666ebb2d4d9f58d93c11102e9437640411846566c0931fe586a3dd0578f5",
+      "chain_sha256": "6f14666ebb2d4d9f58d93c11102e9437640411846566c0931fe586a3dd0578f5",
+      "tx_hash": "0xf9d344983317d943a40f1037483b07d6a977d3a2349b5a4d6d9cba3e950d1f63",
+      "confirmations": 40,
+      "block_number": 1000
+    },
+    {
+      "record_type": "question_bank_commitment",
+      "reference_id": "BANK-1",
+      "status": "VERIFIED",
+      "detail": "hash matches a confirmed record",
+      "expected_sha256": "bbc34f17d48914261456c2690cc29a2e4fe86082eca058bc0de8af0bf1371a63",
+      "chain_sha256": "bbc34f17d48914261456c2690cc29a2e4fe86082eca058bc0de8af0bf1371a63",
+      "tx_hash": "0xd1bb1fa6b8626bbcbc6d62d1e84fe57524d1c104de88d30b3c9aff9a3d2a8172",
+      "confirmations": 40,
+      "block_number": 1000
+    },
+    {
+      "record_type": "blueprint_commitment",
+      "reference_id": "BLUEPRINT-1",
+      "status": "VERIFIED",
+      "detail": "hash matches a confirmed record",
+      "expected_sha256": "5c593402f0a2e3c4fdb0cbef317d13d85b9c6ee0db11efd0d83f506f60bc17a4",
+      "chain_sha256": "5c593402f0a2e3c4fdb0cbef317d13d85b9c6ee0db11efd0d83f506f60bc17a4",
+      "tx_hash": "0xa40e86568ee1bf8334c8478170c26644ae237af21d2648b191160f064e36821a",
+      "confirmations": 40,
+      "block_number": 1000
+    },
+    {
+      "record_type": "fingerprint_assignment",
+      "reference_id": "FP-SAMPLE-C017",
+      "status": "VERIFIED",
+      "detail": "hash matches a confirmed record",
+      "expected_sha256": "7a68680d6bf4378c56f048b93437573f3c0128b2e7fd8a9013ff56a3d43a6126",
+      "chain_sha256": "7a68680d6bf4378c56f048b93437573f3c0128b2e7fd8a9013ff56a3d43a6126",
+      "tx_hash": "0xd244a23e15a4b0caf2d62af1c7205613b40ee9f2e134083882ff40f9946d7ccb",
+      "confirmations": 40,
+      "block_number": 1000
+    },
+    {
+      "record_type": "distribution_record",
+      "reference_id": "DIST-17",
+      "status": "VERIFIED",
+      "detail": "hash matches a confirmed record",
+      "expected_sha256": "d828075ede276cec1a5aa91369c8fc035c5c70b3f9e55c92d88511d72e9f229b",
+      "chain_sha256": "d828075ede276cec1a5aa91369c8fc035c5c70b3f9e55c92d88511d72e9f229b",
+      "tx_hash": "0xe498845fab62a580dfeedc33720649d8ed3ecf54eab6a7e34318befd1440d29b",
+      "confirmations": 40,
+      "block_number": 1000
+    },
+    {
+      "record_type": "security_event",
+      "reference_id": "EVENT-1",
+      "status": "VERIFIED",
+      "detail": "hash matches a confirmed record",
+      "expected_sha256": "affe3b488e3adfa145eb7aeb90cb24eba6287a469d96c674cde9437e6a2a360c",
+      "chain_sha256": "affe3b488e3adfa145eb7aeb90cb24eba6287a469d96c674cde9437e6a2a360c",
+      "tx_hash": "0x08344180c7f7bc26cac8496d6ff262d6cfdac3f34792b576047e7e4b48f1f77a",
+      "confirmations": 40,
+      "block_number": 1000
+    }
+  ],
+  "banner": "SAMPLE REPORT: simulated fingerprint and blockchain data, not evidence",
+  "matches": [
+    {
+      "fingerprint_id": "FP-SAMPLE-C017",
+      "method": "sample PDF keyword marker",
+      "quality": 0.98,
+      "authenticated": true,
+      "paper_id": "PAPER-1",
+      "centre_id": "CENTRE-017"
+    }
+  ],
+  "detections": [
+    {
+      "fingerprint_id": "FP-SAMPLE-C017",
+      "method": "sample PDF keyword marker",
+      "quality": 0.98,
+      "authenticated": true
+    }
+  ],
+  "assessment": {
+    "outcome": "Confirmed fingerprint match",
+    "score": 99.4,
+    "reasons": [
+      "Authenticated high-quality detection with a verified assignment record and consistent distribution record."
+    ],
+    "components": {
+      "detection_quality": 29.4,
+      "registered_match": 25,
+      "document_integrity": 10,
+      "blockchain": 15.0,
+      "distribution": 10,
+      "completeness": 10.0
+    },
+    "calibrated": false
+  },
+  "limitations": [
+    "SAMPLE DATA: produced with test doubles, not the Account 8/9 modules.",
+    "Alteration heuristics are uncalibrated and can give false results.",
+    "A fingerprint match is a technical association between a document and a registered copy. It does not prove who photographed, copied or leaked the paper."
+  ]
+}
