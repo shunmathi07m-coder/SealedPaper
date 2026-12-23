@@ -1,0 +1,5 @@
+question_type,question_text,topic,difficulty,marks,option_a,option_b,correct_answer
+mcq,2 + 2 = ?,Basics,easy,1,3,4,B
+mcq,3 + 3 = ?,Basics,easy,-1,6,7,A
+mcq,4 + 4 = ?,Basics,trivial,1,8,9,Z
+mcq,2 + 2 = ?,Basics,easy,1,3,4,B

@@ -1,0 +1,6 @@
+question_type,question_text,subject,topic,difficulty,marks,negative_marks,option_a,option_b,option_c,option_d,option_e,option_f,option_g,option_h,option_i,option_j,correct_answer,explanation,tags,status
+mcq,Which layer of the OSI model handles routing?,,OSI Model,easy,1,0.25,Transport,Data Link,Network,Session,,,,,,,C,Routing is a layer 3 function.,osi|routing,
+multiple_select,Which of these are transport-layer protocols?,,Transport,medium,2,0,TCP,UDP,IP,ARP,,,,,,,A|B,,protocols,
+true_false,UDP guarantees in-order delivery.,,Transport,easy,1,0,,,,,,,,,,,false,,udp,
+short_answer,What is the default port for HTTPS?,,Ports,easy,1,0,,,,,,,,,,,443,,web,
+descriptive,Explain the TCP three-way handshake.,,TCP,hard,10,0,,,,,,,,,,,"SYN, SYN-ACK, ACK with sequence number exchange.",,tcp,

@@ -1,0 +1,113 @@
+{
+  "questions": [
+    {
+      "question_type": "mcq",
+      "question_text": "Which layer of the OSI model handles routing?",
+      "topic": "OSI Model",
+      "difficulty": "easy",
+      "marks": "1",
+      "negative_marks": "0.25",
+      "correct_answer": [
+        "C"
+      ],
+      "tags": [
+        "osi",
+        "routing"
+      ],
+      "explanation": "Routing is a layer 3 function.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Transport"
+        },
+        {
+          "key": "B",
+          "text": "Data Link"
+        },
+        {
+          "key": "C",
+          "text": "Network"
+        },
+        {
+          "key": "D",
+          "text": "Session"
+        }
+      ]
+    },
+    {
+      "question_type": "multiple_select",
+      "question_text": "Which of these are transport-layer protocols?",
+      "topic": "Transport",
+      "difficulty": "medium",
+      "marks": "2",
+      "negative_marks": "0",
+      "correct_answer": [
+        "A",
+        "B"
+      ],
+      "tags": [
+        "protocols"
+      ],
+      "explanation": "",
+      "options": [
+        {
+          "key": "A",
+          "text": "TCP"
+        },
+        {
+          "key": "B",
+          "text": "UDP"
+        },
+        {
+          "key": "C",
+          "text": "IP"
+        },
+        {
+          "key": "D",
+          "text": "ARP"
+        }
+      ]
+    },
+    {
+      "question_type": "true_false",
+      "question_text": "UDP guarantees in-order delivery.",
+      "topic": "Transport",
+      "difficulty": "easy",
+      "marks": "1",
+      "negative_marks": "0",
+      "correct_answer": false,
+      "tags": [
+        "udp"
+      ],
+      "explanation": ""
+    },
+    {
+      "question_type": "short_answer",
+      "question_text": "What is the default port for HTTPS?",
+      "topic": "Ports",
+      "difficulty": "easy",
+      "marks": "1",
+      "negative_marks": "0",
+      "correct_answer": [
+        "443"
+      ],
+      "tags": [
+        "web"
+      ],
+      "explanation": ""
+    },
+    {
+      "question_type": "descriptive",
+      "question_text": "Explain the TCP three-way handshake.",
+      "topic": "TCP",
+      "difficulty": "hard",
+      "marks": "10",
+      "negative_marks": "0",
+      "correct_answer": "SYN, SYN-ACK, ACK with sequence number exchange.",
+      "tags": [
+        "tcp"
+      ],
+      "explanation": ""
+    }
+  ]
+}
